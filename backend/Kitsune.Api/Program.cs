@@ -5,6 +5,7 @@ using Kitsune.Api.Endpoints.Modules;
 using Kitsune.Api.Middleware;
 using Kitsune.Application;
 using Kitsune.Infrastructure;
+using Kitsune.Infrastructure.Security;
 using Scalar.AspNetCore;
 
 DotEnvLoader.LoadNearestEnvFiles();
@@ -20,6 +21,12 @@ builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
 builder.Services.AddProblemDetails();
 builder.Services.AddOpenApi();
 
+var jwtSettings = JwtSecuritySettings.ResolveFromConfiguration(
+    builder.Configuration,
+    builder.Environment.IsDevelopment());
+
+builder.Services.AddKitsuneAuthentication(jwtSettings);
+
 var allowedOrigins = (Environment.GetEnvironmentVariable("ALLOWED_ORIGINS")
         ?? builder.Configuration["Cors:AllowedOrigins"]
         ?? "http://localhost:5173,http://localhost:5174")
@@ -31,18 +38,21 @@ builder.Services.AddCors(options =>
     {
         policy.WithOrigins(allowedOrigins)
             .AllowAnyHeader()
-            .AllowAnyMethod();
+            .AllowAnyMethod()
+            .AllowCredentials();
     });
 });
 
 builder.Services
     .AddApplicationLayer()
-    .AddInfrastructureLayer(builder.Configuration);
+    .AddInfrastructureLayer(builder.Configuration, jwtSettings);
 
 var app = builder.Build();
 
 app.UseExceptionHandler();
 app.UseCors("KitsuneDefaultCors");
+app.UseAuthentication();
+app.UseAuthorization();
 
 if (app.Environment.IsDevelopment())
 {
@@ -51,6 +61,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.MapSystemEndpoints();
+app.MapAuthEndpoints();
 app.MapIdentityEndpoints();
 app.MapDictionaryEndpoints();
 app.MapLearningEndpoints();

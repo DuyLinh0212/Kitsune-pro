@@ -324,10 +324,10 @@
     "semantic_hash": "032c5cdb44d6ab8edc4a94ec2570d4d5"
   },
   ".agents/CHANGELOG.md": {
-    "mtime": 1797671606.122439,
-    "seen": 1797673456.6043396,
-    "ast_hash": "c12d98f869e64e7a3ab2374f1198c0cc",
-    "semantic_hash": "c12d98f869e64e7a3ab2374f1198c0cc"
+    "mtime": 1797676898.7377334,
+    "seen": 1797677003.268898,
+    "ast_hash": "a483182b82c54480dc3774aded1b9d60",
+    "semantic_hash": ""
   },
   ".agents/rules/01-workflow-and-hygiene.md": {
     "mtime": 1797671605.7451036,
@@ -348,10 +348,10 @@
     "semantic_hash": "afdefe83232e99f806f696ff45878198"
   },
   ".agents/rules/04-security-and-architecture.md": {
-    "mtime": 1797671605.8045127,
-    "seen": 1797673456.604344,
-    "ast_hash": "4d31c28229e891412e6aaa517ea1aaca",
-    "semantic_hash": "4d31c28229e891412e6aaa517ea1aaca"
+    "mtime": 1797674756.7945652,
+    "seen": 1797677003.2689037,
+    "ast_hash": "41b5b4686b34935bc4fd9d3926b4b251",
+    "semantic_hash": ""
   },
   "AGENTS.md": {
     "mtime": 1797671605.7268777,
@@ -360,10 +360,10 @@
     "semantic_hash": "1fc42ac63fef17f6b2be39f9f8c1b5bb"
   },
   "README.md": {
-    "mtime": 1797671625.1487846,
-    "seen": 1797673456.6043458,
-    "ast_hash": "53ec4aa88b2e38b9c6882edfd6c9c58a",
-    "semantic_hash": "53ec4aa88b2e38b9c6882edfd6c9c58a"
+    "mtime": 1797674757.052948,
+    "seen": 1797677003.2689064,
+    "ast_hash": "abae88121149e94a28d788c7cadce540",
+    "semantic_hash": ""
   },
   "ai-service/README.md": {
     "mtime": 1797671625.3658266,
@@ -378,16 +378,16 @@
     "semantic_hash": "b628644807f498612cb5823d084ad764"
   },
   "docs/api/CONVENTIONS.md": {
-    "mtime": 1797671648.324023,
-    "seen": 1797673456.6043487,
-    "ast_hash": "8e98988bc12501c40e28e44cfe8fdc55",
-    "semantic_hash": "8e98988bc12501c40e28e44cfe8fdc55"
+    "mtime": 1797676898.634712,
+    "seen": 1797677003.2689106,
+    "ast_hash": "86194a6138621dc7a7f463d96529abd8",
+    "semantic_hash": ""
   },
   "docs/architecture/OVERVIEW.md": {
-    "mtime": 1797671648.2808733,
-    "seen": 1797673456.6043496,
-    "ast_hash": "e555009c040d4ae90f3dbf7ebc950359",
-    "semantic_hash": "e555009c040d4ae90f3dbf7ebc950359"
+    "mtime": 1797674756.9059741,
+    "seen": 1797677003.2689116,
+    "ast_hash": "bcbff1cc70c92a56cbe10c8dce13f705",
+    "semantic_hash": ""
   },
   "docs/database/SCHEMA.md": {
     "mtime": 1797671998.3626184,
@@ -444,58 +444,58 @@
     "semantic_hash": "af93c6fcba97c264dedc62b12baf1742"
   },
   "backend/Kitsune.Api/Endpoints/Modules/AssessmentEndpoints.cs": {
-    "mtime": 1797674719.3607388,
-    "seen": 1797674824.5008402,
-    "ast_hash": "ecb238ab6527db368da9ca00abd208c1",
-    "semantic_hash": "ecb238ab6527db368da9ca00abd208c1"
+    "mtime": 1797676502.2666764,
+    "seen": 1797677003.268747,
+    "ast_hash": "371ec87b0a184bd9fb7d3f2a641c7efb",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Api/Endpoints/Modules/CommunityEndpoints.cs": {
-    "mtime": 1797674719.4397686,
-    "seen": 1797674824.5008414,
-    "ast_hash": "edc8e53435cceff21b1315b21aae8e12",
-    "semantic_hash": "edc8e53435cceff21b1315b21aae8e12"
+    "mtime": 1797676013.595074,
+    "seen": 1797677003.2687502,
+    "ast_hash": "244f64f9bbad27ed45c1903e4d4e0406",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Api/Endpoints/Modules/DictionaryEndpoints.cs": {
-    "mtime": 1797674719.1727498,
-    "seen": 1797674824.5008428,
-    "ast_hash": "47ab590d0c38f369bac9d77eb0a58964",
-    "semantic_hash": "47ab590d0c38f369bac9d77eb0a58964"
+    "mtime": 1797676192.6870928,
+    "seen": 1797677003.2687511,
+    "ast_hash": "b92d68a1bc78661281cb6a87bc7855a6",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Api/Endpoints/Modules/IdentityEndpoints.cs": {
-    "mtime": 1797674719.096436,
-    "seen": 1797674824.5008445,
-    "ast_hash": "b985cd7f9acc4ee42b3754c66d15333b",
-    "semantic_hash": "b985cd7f9acc4ee42b3754c66d15333b"
+    "mtime": 1797676013.431403,
+    "seen": 1797677003.2687523,
+    "ast_hash": "367f72d0c056226a64dfc5ae67f48f24",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Api/Endpoints/Modules/LearningEndpoints.cs": {
-    "mtime": 1797674719.2740097,
-    "seen": 1797674824.500846,
-    "ast_hash": "65d15fadff607f2ccd60544b91a8ca16",
-    "semantic_hash": "65d15fadff607f2ccd60544b91a8ca16"
+    "mtime": 1797676360.7986603,
+    "seen": 1797677003.2687533,
+    "ast_hash": "f1edbe934cb685d33799bf193d1e28f9",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Api/Endpoints/SystemEndpoints.cs": {
-    "mtime": 1797674718.947777,
-    "seen": 1797674824.5008469,
-    "ast_hash": "519b17f18403a528aa5f523f5fb3f4d0",
-    "semantic_hash": "519b17f18403a528aa5f523f5fb3f4d0"
+    "mtime": 1797676013.5271173,
+    "seen": 1797677003.2687547,
+    "ast_hash": "141e65b8011c63c5b96abc5fb0e221fb",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Api/Kitsune.Api.csproj": {
-    "mtime": 1797674718.6945884,
-    "seen": 1797674824.500848,
-    "ast_hash": "af0953362a34a7b51d7a30e77a27f188",
-    "semantic_hash": "af0953362a34a7b51d7a30e77a27f188"
+    "mtime": 1797675734.3814626,
+    "seen": 1797677003.268756,
+    "ast_hash": "2d7f6b5425a55bcc99fe6be8a1967586",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Api/Middleware/GlobalExceptionHandler.cs": {
-    "mtime": 1797674718.868167,
-    "seen": 1797674824.5008492,
-    "ast_hash": "94a2e14d8fd81bbf8c898f69a3846830",
-    "semantic_hash": "94a2e14d8fd81bbf8c898f69a3846830"
+    "mtime": 1797675808.1453528,
+    "seen": 1797677003.2687573,
+    "ast_hash": "c9f27947e1cf92e294e021b069834437",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Api/Program.cs": {
-    "mtime": 1797674719.6678505,
-    "seen": 1797674824.5008502,
-    "ast_hash": "931c6773634fbf731199959f020dc52d",
-    "semantic_hash": "931c6773634fbf731199959f020dc52d"
+    "mtime": 1797676502.6695664,
+    "seen": 1797677003.2687585,
+    "ast_hash": "93c13a618ace4350f604beabc7b1e9df",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Api/appsettings.json": {
     "mtime": 1797674719.7523644,
@@ -516,10 +516,10 @@
     "semantic_hash": "f8303f2912826d96631290080c639e21"
   },
   "backend/Kitsune.Application/DependencyInjection.cs": {
-    "mtime": 1797674620.260988,
-    "seen": 1797674824.5008566,
-    "ast_hash": "ff47edb56d680a1068a7314aa9d3b6f9",
-    "semantic_hash": "ff47edb56d680a1068a7314aa9d3b6f9"
+    "mtime": 1797676502.374853,
+    "seen": 1797677003.2687657,
+    "ast_hash": "26cf5ac79d7b0000c71f7358c40a9849",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Application/Kitsune.Application.csproj": {
     "mtime": 1797674619.2979004,
@@ -528,34 +528,34 @@
     "semantic_hash": "ba0022bd0a72f4f49851f4b0ee476e63"
   },
   "backend/Kitsune.Application/Modules/Assessment/AssessmentUseCases.cs": {
-    "mtime": 1797674619.9281404,
-    "seen": 1797674824.5008585,
-    "ast_hash": "33296f087abb117edeeeb1511c9b9119",
-    "semantic_hash": "33296f087abb117edeeeb1511c9b9119"
+    "mtime": 1797676410.9312212,
+    "seen": 1797677003.2687697,
+    "ast_hash": "25477c30ded6b2c9b876769fdc4f80da",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Application/Modules/Community/CommunityUseCases.cs": {
-    "mtime": 1797674620.0577576,
-    "seen": 1797674824.50086,
-    "ast_hash": "a21967838645ddd7ff83c88686579378",
-    "semantic_hash": "a21967838645ddd7ff83c88686579378"
+    "mtime": 1797675865.8373554,
+    "seen": 1797677003.2687712,
+    "ast_hash": "f1048a1d73e7e15b2ecd33075b1beebf",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Application/Modules/Dictionary/DictionaryUseCases.cs": {
-    "mtime": 1797674619.7138476,
-    "seen": 1797674824.500861,
-    "ast_hash": "8b5d69f2a32857212e2460cbc2a0f356",
-    "semantic_hash": "8b5d69f2a32857212e2460cbc2a0f356"
+    "mtime": 1797676071.4901428,
+    "seen": 1797677003.268773,
+    "ast_hash": "37a866d7f7e3bd2125d55269fd384a28",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Application/Modules/Identity/IdentityUseCases.cs": {
-    "mtime": 1797674619.6206937,
-    "seen": 1797674824.500862,
-    "ast_hash": "2e4fc57773659d2f307f1790ba51df64",
-    "semantic_hash": "2e4fc57773659d2f307f1790ba51df64"
+    "mtime": 1797675865.614489,
+    "seen": 1797677003.2687757,
+    "ast_hash": "a0f967a52dab689d7330453d8ea3222d",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Application/Modules/Learning/LearningUseCases.cs": {
-    "mtime": 1797674619.822615,
-    "seen": 1797674824.5008633,
-    "ast_hash": "34731f921e1b2dea1b9f4684ffa52c7c",
-    "semantic_hash": "34731f921e1b2dea1b9f4684ffa52c7c"
+    "mtime": 1797676235.713806,
+    "seen": 1797677003.268778,
+    "ast_hash": "82c246b22171fdf0f07d12c1ced59e5d",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Domain/Common/Result.cs": {
     "mtime": 1797674596.2099676,
@@ -564,10 +564,10 @@
     "semantic_hash": "6717ee087fd88764719b59ec60a76ab4"
   },
   "backend/Kitsune.Domain/Enums/KitsuneEnums.cs": {
-    "mtime": 1797674596.3135512,
-    "seen": 1797674824.5008652,
-    "ast_hash": "911180226e9e4f0d8a0315d51fcf272c",
-    "semantic_hash": "911180226e9e4f0d8a0315d51fcf272c"
+    "mtime": 1797675734.5593297,
+    "seen": 1797677003.268783,
+    "ast_hash": "e1ea4d03c306fcac9592359f590bf39d",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Domain/Kitsune.Domain.csproj": {
     "mtime": 1797674596.121187,
@@ -606,46 +606,46 @@
     "semantic_hash": "5b7723218d6ef4c896889a3cf05a3fbe"
   },
   "backend/Kitsune.Infrastructure/DependencyInjection.cs": {
-    "mtime": 1797674687.6911943,
-    "seen": 1797674824.5008724,
-    "ast_hash": "c2930ec9802bebb0db7615249a5fcde1",
-    "semantic_hash": "c2930ec9802bebb0db7615249a5fcde1"
+    "mtime": 1797676502.5381794,
+    "seen": 1797677003.2687979,
+    "ast_hash": "3ec083518f62e76f19f90f68c4d9ac2d",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Infrastructure/Kitsune.Infrastructure.csproj": {
-    "mtime": 1797674686.8311427,
-    "seen": 1797674824.5008736,
-    "ast_hash": "7f213584cf47e21c711174288b687b19",
-    "semantic_hash": "7f213584cf47e21c711174288b687b19"
+    "mtime": 1797675734.436463,
+    "seen": 1797677003.268799,
+    "ast_hash": "895a8f2d7d7dd23a1c27dc895280c2bc",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Infrastructure/Modules/Assessment/AssessmentReadRepository.cs": {
-    "mtime": 1797674687.485051,
-    "seen": 1797674824.5008745,
-    "ast_hash": "2b0ff982e6ce87fb28f69d7d168be18b",
-    "semantic_hash": "2b0ff982e6ce87fb28f69d7d168be18b"
+    "mtime": 1797676502.0703511,
+    "seen": 1797677003.2688005,
+    "ast_hash": "530b7ec15977bb2e935360fbe72dda3f",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Infrastructure/Modules/Community/CommunityReadRepository.cs": {
-    "mtime": 1797674687.5947077,
-    "seen": 1797674824.5008757,
-    "ast_hash": "a8208d64fb13b7c37e427f0dfc2bd4c8",
-    "semantic_hash": "a8208d64fb13b7c37e427f0dfc2bd4c8"
+    "mtime": 1797675968.0625927,
+    "seen": 1797677003.268803,
+    "ast_hash": "a57dec15f790fe3a8984bb25211bc028",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Infrastructure/Modules/Dictionary/DictionaryReadRepository.cs": {
-    "mtime": 1797674687.207233,
-    "seen": 1797674824.500877,
-    "ast_hash": "58ec9f30044dc3f199cd3190ddd033dc",
-    "semantic_hash": "58ec9f30044dc3f199cd3190ddd033dc"
+    "mtime": 1797676192.3416512,
+    "seen": 1797677003.268805,
+    "ast_hash": "bd67045d165d17a06bddb9f7f7bbe1ea",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Infrastructure/Modules/Identity/IdentityReadRepository.cs": {
-    "mtime": 1797674687.098015,
-    "seen": 1797674824.5008779,
-    "ast_hash": "8735dbbb433269a2c751e9216c958895",
-    "semantic_hash": "8735dbbb433269a2c751e9216c958895"
+    "mtime": 1797675967.8332837,
+    "seen": 1797677003.2688088,
+    "ast_hash": "1f9e9390156f9cc6acd83e258bbc2614",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Infrastructure/Modules/Learning/LearningReadRepository.cs": {
-    "mtime": 1797674687.3761551,
-    "seen": 1797674824.5008788,
-    "ast_hash": "b98dfed8b4797631884889e2a936c191",
-    "semantic_hash": "b98dfed8b4797631884889e2a936c191"
+    "mtime": 1797676360.462161,
+    "seen": 1797677003.2688112,
+    "ast_hash": "6cf50782bb86723c73ae7a64de2e71b1",
+    "semantic_hash": ""
   },
   "backend/Kitsune.Infrastructure/Persistence/NpgsqlPersistenceServices.cs": {
     "mtime": 1797674687.0010424,
@@ -682,5 +682,161 @@
     "seen": 1797674824.5009584,
     "ast_hash": "33a3fc5c7a21eae39181a323c511c1ce",
     "semantic_hash": "33a3fc5c7a21eae39181a323c511c1ce"
+  },
+  "backend/Kitsune.Api/Configuration/JwtAuthenticationSetup.cs": {
+    "mtime": 1797675796.1940308,
+    "seen": 1797677003.2687428,
+    "ast_hash": "8d62c667e056f8ecbc989a6b8a777823",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Api/Endpoints/ApiResultMapper.cs": {
+    "mtime": 1797675796.261778,
+    "seen": 1797677003.2687452,
+    "ast_hash": "bfaafdcc880d574f983ab13cad1afac8",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Api/Endpoints/Modules/AuthEndpoints.cs": {
+    "mtime": 1797676013.3186135,
+    "seen": 1797677003.2687485,
+    "ast_hash": "bb503eec31088396f8b50920f72c06b0",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Application/Common/Interfaces/ISecurityAbstractions.cs": {
+    "mtime": 1797675795.900493,
+    "seen": 1797677003.2687628,
+    "ast_hash": "4bba5b83316a9b2dc367949b98a348b5",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Application/Modules/Assessment/AssessmentModels.cs": {
+    "mtime": 1797676410.8406436,
+    "seen": 1797677003.2687685,
+    "ast_hash": "8aea0bc413cbf1511b91f028b8491bd1",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Application/Modules/Dictionary/DictionaryModels.cs": {
+    "mtime": 1797676071.4040675,
+    "seen": 1797677003.2687721,
+    "ast_hash": "b6836d763e0eb4a4f67b18b4e5cc3fac",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Application/Modules/Identity/IdentityModels.cs": {
+    "mtime": 1797675865.492444,
+    "seen": 1797677003.2687745,
+    "ast_hash": "1585e0089c247ba1b6ba496e43b9861b",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Application/Modules/Learning/LearningModels.cs": {
+    "mtime": 1797676235.6253257,
+    "seen": 1797677003.2687767,
+    "ast_hash": "0ca8aa7e9c7ddd73dd920eaee7af179a",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Application/Modules/System/SystemAnalyticsUseCases.cs": {
+    "mtime": 1797675865.767526,
+    "seen": 1797677003.2687793,
+    "ast_hash": "b7844dcdc5b34d2abfe361dfcb6067f2",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Domain/Enums/EnumDatabaseMapper.cs": {
+    "mtime": 1797675763.1231768,
+    "seen": 1797677003.268782,
+    "ast_hash": "6ca2fad537b9c55bd666faab170b8796",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Domain/Modules/Assessment/ExamAnswerGrader.cs": {
+    "mtime": 1797675763.3857088,
+    "seen": 1797677003.2687871,
+    "ast_hash": "23fa493c3dfa9eb6d7c8b77e9cb62405",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Domain/Modules/Dictionary/JapaneseTextParser.cs": {
+    "mtime": 1797675763.4445927,
+    "seen": 1797677003.2687912,
+    "ast_hash": "1756cc729f283c65fa20e87a031b3798",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Domain/Modules/Learning/KnowledgeSkillClassifier.cs": {
+    "mtime": 1797675763.264438,
+    "seen": 1797677003.268794,
+    "ast_hash": "5122e128622b98d4b74b94bfc28fe59b",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Domain/Modules/Learning/SrsScheduler.cs": {
+    "mtime": 1797675763.2009544,
+    "seen": 1797677003.2687967,
+    "ast_hash": "744c4b772c23dce6646b5ed895157402",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Modules/Assessment/AssessmentWriteRepository.cs": {
+    "mtime": 1797676963.8695872,
+    "seen": 1797677003.2688015,
+    "ast_hash": "af768a6a84c1374af667f1e9ae5ac94a",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Modules/Community/CommunityWriteRepository.cs": {
+    "mtime": 1797675968.1403801,
+    "seen": 1797677003.2688038,
+    "ast_hash": "a0260df4a1824d1bed09db70216a7414",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Modules/Dictionary/DictionaryWriteRepository.cs": {
+    "mtime": 1797676698.8508258,
+    "seen": 1797677003.2688065,
+    "ast_hash": "19780976c269bf96126342275bc54c0d",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Modules/Dictionary/VocabularyFolderRepository.cs": {
+    "mtime": 1797676698.570079,
+    "seen": 1797677003.2688076,
+    "ast_hash": "9535edfd0a14bcee57827a49fd5ceaba",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Modules/Identity/IdentityWriteRepository.cs": {
+    "mtime": 1797676699.0008807,
+    "seen": 1797677003.26881,
+    "ast_hash": "4036d295f3f3805bf47895c7e87f6bec",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Modules/Learning/LearningWriteRepository.cs": {
+    "mtime": 1797676360.7057192,
+    "seen": 1797677003.2688122,
+    "ast_hash": "0c3cc3e745f596c2de27d546ce808811",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Modules/Learning/SrsRepository.cs": {
+    "mtime": 1797676360.6186056,
+    "seen": 1797677003.2688136,
+    "ast_hash": "84cbb5313d9c21a73da7d0e8164acdb1",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Persistence/NpgsqlCommandExtensions.cs": {
+    "mtime": 1797675796.1260266,
+    "seen": 1797677003.2688146,
+    "ast_hash": "398c54fedb08fbf99fde0a7091cd0d01",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Persistence/SystemAnalyticsRepository.cs": {
+    "mtime": 1797676964.0321572,
+    "seen": 1797677003.2688186,
+    "ast_hash": "9969fda88b9535c5a1fd956150b5d811",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Security/JwtTokenGenerator.cs": {
+    "mtime": 1797675796.0505202,
+    "seen": 1797677003.2688198,
+    "ast_hash": "479a9038fce494783a8377efb0145f7d",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Infrastructure/Security/PasswordHashService.cs": {
+    "mtime": 1797675795.9794924,
+    "seen": 1797677003.268821,
+    "ast_hash": "dc6fb7d32016f4ea418f0808b56ab247",
+    "semantic_hash": ""
+  },
+  "backend/Kitsune.Tests/MigratedDomainAndSecurityTests.cs": {
+    "mtime": 1797676522.43773,
+    "seen": 1797677003.268825,
+    "ast_hash": "609accf64088a76133732ed3de1b6e15",
+    "semantic_hash": ""
   }
 }

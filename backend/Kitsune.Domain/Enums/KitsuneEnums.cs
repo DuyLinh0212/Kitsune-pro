@@ -31,11 +31,112 @@ public enum SrsRating
     Easy = 4
 }
 
+public enum SrsTargetType
+{
+    Vocabulary = 1,
+    Kanji = 2
+}
+
 public enum QuizModeType
 {
     MultipleChoice = 1,
     Listening = 2,
     Writing = 3
+}
+
+public enum QuizDynamicMode
+{
+    Meaning = 1,
+    Reading = 2,
+    KanjiToHanViet = 3,
+    Mixed = 4
+}
+
+public enum ExamQuestionType
+{
+    KanjiReading = 1,
+    KanjiWriting = 2,
+    ContextMeaning = 3,
+    Synonym = 4,
+    WordUsage = 5,
+    GrammarFill = 6,
+    SentenceOrder = 7,
+    TextGrammar = 8,
+    ReadingShort = 9,
+    ReadingMedium = 10,
+    ReadingLong = 11,
+    ReadingCompare = 12,
+    ReadingInfo = 13,
+    Listening = 14,
+    General = 15
+}
+
+public enum MinigameType
+{
+    BubblePop = 1,
+    KanaPath = 2,
+    MemoryMatch = 3,
+    Listening = 4
+}
+
+public enum LearningEvidenceSourceType
+{
+    Srs = 1,
+    Exam = 2,
+    Legacy = 3
+}
+
+public enum KnowledgeSkillCategory
+{
+    Vocabulary = 1,
+    Kanji = 2,
+    Grammar = 3,
+    Reading = 4
+}
+
+public enum KnowledgeNodeStatus
+{
+    Learning = 1,
+    Weak = 2,
+    Growing = 3,
+    Strong = 4
+}
+
+public enum NotificationType
+{
+    System = 1,
+    PostComment = 2,
+    CommentReply = 3,
+    QuizAttempt = 4
+}
+
+public enum SystemLogType
+{
+    All = 0,
+    Quiz = 1,
+    Srs = 2,
+    Activity = 3,
+    Exception = 4
+}
+
+public enum GlobalSearchEntityKind
+{
+    Post = 1,
+    Quiz = 2,
+    Vocabulary = 3,
+    Kanji = 4
+}
+
+public enum OtpPurpose
+{
+    PasswordReset = 1,
+    EmailVerification = 2
+}
+
+public enum FolderItemCopyKind
+{
+    Vocabulary = 1,
+    Kanji = 2
 }
 
 public enum DatabaseHealthState

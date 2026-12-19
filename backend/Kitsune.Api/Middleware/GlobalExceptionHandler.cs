@@ -10,16 +10,39 @@ public sealed class GlobalExceptionHandler(ILogger<GlobalExceptionHandler> logge
         Exception exception,
         CancellationToken cancellationToken)
     {
-        logger.LogError(exception, "Unhandled request error on {Method} {Path}", httpContext.Request.Method, httpContext.Request.Path);
+        var (statusCode, title, detail) = exception switch
+        {
+            UnauthorizedAccessException => (
+                StatusCodes.Status401Unauthorized,
+                "Auth.Unauthorized",
+                "Authentication is required to access this resource."),
+            ArgumentException argumentException => (
+                StatusCodes.Status400BadRequest,
+                "Validation.InvalidArgument",
+                argumentException.Message),
+            _ => (
+                StatusCodes.Status500InternalServerError,
+                "Unexpected server error",
+                "An internal error occurred while processing the request.")
+        };
+
+        if (statusCode == StatusCodes.Status500InternalServerError)
+        {
+            logger.LogError(
+                exception,
+                "Unhandled request error on {Method} {Path}",
+                httpContext.Request.Method,
+                httpContext.Request.Path);
+        }
 
         var problemDetails = new ProblemDetails
         {
-            Status = StatusCodes.Status500InternalServerError,
-            Title = "Unexpected server error",
-            Detail = "An internal error occurred while processing the request."
+            Status = statusCode,
+            Title = title,
+            Detail = detail
         };
 
-        httpContext.Response.StatusCode = StatusCodes.Status500InternalServerError;
+        httpContext.Response.StatusCode = statusCode;
         await httpContext.Response.WriteAsJsonAsync(problemDetails, cancellationToken);
         return true;
     }
