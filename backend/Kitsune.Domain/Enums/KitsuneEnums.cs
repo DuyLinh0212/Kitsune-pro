@@ -146,6 +146,13 @@ public enum DatabaseHealthState
     Unconfigured = 3
 }
 
+public enum DatabaseTargetEnvironment
+{
+    Local = 1,
+    Staging = 2,
+    Production = 3
+}
+
 public enum AccountStatusFilter
 {
     All = 0,

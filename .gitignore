@@ -46,6 +46,7 @@ bin/
 obj/
 .vs/
 *.user
+!frontend/Kitsune.Web.User/
 *.suo
 *.cache
 TestResults/

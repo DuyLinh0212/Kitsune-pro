@@ -28,4 +28,26 @@ public sealed class ArchitectureCoreTests
         Assert.Equal(PagedRequest.MaxPageSize, request.NormalizedPageSize);
         Assert.Equal(0, request.Offset);
     }
+
+    [Fact]
+    public void ResolveTargetConnectionString_SelectsMatchingDatabaseTarget()
+    {
+        const string localUri = "postgresql://postgres:demo@localhost:5432/Kitsune-local";
+        const string stagingUri = "postgresql://demo:demo@ep-staging.aws.neon.tech/Kitsune-staging";
+        const string prodUri = "postgresql://demo:demo@ep-prod.aws.neon.tech/Kitsune-production";
+
+        var (localConn, localTarget) = PostgresConnectionStringResolver.ResolveTargetConnectionString(
+            "local", localUri, stagingUri, prodUri, null);
+        var (stagingConn, stagingTarget) = PostgresConnectionStringResolver.ResolveTargetConnectionString(
+            "staging", localUri, stagingUri, prodUri, null);
+        var (fallbackConn, fallbackTarget) = PostgresConnectionStringResolver.ResolveTargetConnectionString(
+            "local", "", stagingUri, prodUri, null);
+
+        Assert.Equal(Domain.Enums.DatabaseTargetEnvironment.Local, localTarget);
+        Assert.Contains("Database=Kitsune-local", localConn);
+        Assert.Equal(Domain.Enums.DatabaseTargetEnvironment.Staging, stagingTarget);
+        Assert.Contains("Database=Kitsune-staging", stagingConn);
+        Assert.Equal(Domain.Enums.DatabaseTargetEnvironment.Local, fallbackTarget);
+        Assert.Contains("Database=Kitsune-production", fallbackConn);
+    }
 }

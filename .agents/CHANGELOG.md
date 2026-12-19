@@ -2,6 +2,11 @@
 
 All notable task completions are recorded below in reverse chronological order.
 
+## [2026-12-19] Multi-Target Database Selection (`DATABASE_TARGET`) & Local Env Helper
+- Added `DatabaseTargetEnvironment` (`Local`, `Staging`, `Production`) and `PostgresConnectionStringResolver.ResolveTargetConnectionString` so the backend switches cleanly across `Kitsune-local`, `Kitsune-staging`, and `Kitsune-production` via `DATABASE_TARGET`.
+- Added one-command interactive scripts `infrastructure/database/setup-local-db.ps1` and `infrastructure/database/configure-local-env.ps1` and documented `DATABASE_TARGET` + `DATABASE_URL_LOCAL` in `.env.example`.
+- Hardened `infrastructure/database/import-postgres.ps1` for PowerShell 5.1 native command stderr handling.
+
 ## [2026-12-19] Full Backend API Migration (Supabase -> ASP.NET Core 10 + Direct PostgreSQL/Neon)
 - Added JWT Bearer authentication (`Microsoft.AspNetCore.Authentication.JwtBearer`, `Microsoft.IdentityModel.JsonWebTokens`), PBKDF2-SHA256 `PasswordHashService`, policy-based authorization (`AuthenticatedUser`, `AdminOnly`), and standardized `ApiResultMapper`.
 - Implemented pure domain services & enums in `Kitsune.Domain`: `SrsScheduler` (8-box Leitner), `ExamAnswerGrader` (15 JLPT types including whitespace-insensitive `SentenceOrder`), `KnowledgeSkillClassifier`, `JapaneseTextParser`, and `EnumDatabaseMapper`.

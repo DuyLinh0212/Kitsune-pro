@@ -1,9 +1,39 @@
+using Kitsune.Domain.Enums;
 using Npgsql;
 
 namespace Kitsune.Infrastructure.Persistence;
 
 public static class PostgresConnectionStringResolver
 {
+    public static (string ConnectionString, DatabaseTargetEnvironment Target) ResolveTargetConnectionString(
+        string? rawTarget,
+        string? localUrl,
+        string? stagingUrl,
+        string? productionUrl,
+        string? fallbackConfigConnection)
+    {
+        var parsedTarget = ParseTargetEnvironment(rawTarget);
+        var selected = parsedTarget switch
+        {
+            DatabaseTargetEnvironment.Local => FirstNonEmpty(localUrl, productionUrl, fallbackConfigConnection),
+            DatabaseTargetEnvironment.Staging => FirstNonEmpty(stagingUrl, productionUrl, fallbackConfigConnection),
+            _ => FirstNonEmpty(productionUrl, fallbackConfigConnection)
+        };
+
+        return (NormalizeConnectionString(selected), parsedTarget);
+    }
+
+    public static DatabaseTargetEnvironment ParseTargetEnvironment(string? rawTarget) =>
+        (rawTarget ?? string.Empty).Trim().ToLowerInvariant() switch
+        {
+            "local" => DatabaseTargetEnvironment.Local,
+            "staging" => DatabaseTargetEnvironment.Staging,
+            _ => DatabaseTargetEnvironment.Production
+        };
+
+    private static string FirstNonEmpty(params string?[] candidates) =>
+        candidates.FirstOrDefault(value => !string.IsNullOrWhiteSpace(value)) ?? string.Empty;
+
     public static string NormalizeConnectionString(string? rawValue)
     {
         if (string.IsNullOrWhiteSpace(rawValue))

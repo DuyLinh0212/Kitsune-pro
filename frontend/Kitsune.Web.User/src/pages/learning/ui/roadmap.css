@@ -1,0 +1,98 @@
+:where(.roadmap) .topic-page { min-height: 100%; padding: clamp(22px, 4vw, 48px); background: #fff7e8; }
+:where(.roadmap) .learning-toolbar, :where(.roadmap) .learning-layout, :where(.roadmap) .status--error { max-width: 1180px; margin-inline: auto; }
+:where(.roadmap) .learning-toolbar { display: flex; justify-content: space-between; gap: 18px; align-items: flex-end; padding-bottom: 18px; border-bottom: 1px solid #ead5b7; }
+:where(.roadmap) .learning-toolbar p, :where(.roadmap) .eyebrow, :where(.roadmap) .rail-label { margin: 0 0 5px; color: #b6502c; font: 800 .7rem/1.2 ui-monospace, "Cascadia Code", monospace; letter-spacing: .11em; text-transform: uppercase; }
+:where(.roadmap) h1, :where(.roadmap) h2, :where(.roadmap) h3 { margin: 0; color: #302a40; font-family: var(--font-ui, inherit); letter-spacing: -.035em; }
+:where(.roadmap) h1 { font-size: clamp(1.75rem, 3vw, 2.55rem); line-height: 1.05; }
+:where(.roadmap) .learning-toolbar a { min-height: 40px; display: inline-flex; align-items: center; gap: 12px; padding: 0 13px; border: 1px solid #e6cda9; border-radius: 10px; color: #8f4328; background: #fffdf8; font-size: .82rem; font-weight: 850; text-decoration: none; }
+:where(.roadmap) .status, :where(.roadmap) .empty-copy { margin: 18px 0 0; padding: 16px; border: 1px solid #ecd8bb; color: #75665f; background: #fffaf1; }
+:where(.roadmap) .status--error { color: #943a2c; border-color: #efc4b4; background: #fff0eb; }
+:where(.roadmap) .learning-layout { display: grid; grid-template-columns: minmax(230px, 285px) minmax(0, 1fr); gap: clamp(22px, 4vw, 48px); padding-top: 26px; }
+:where(.roadmap) .topic-rail { position: sticky; top: 22px; align-self: start; display: grid; gap: 6px; padding: 12px; border: 1px solid #ead5b7; border-radius: 12px; background: #fffaf1; }
+:where(.roadmap) .rail-label { padding: 5px 7px 9px; }
+:where(.roadmap) .topic-tab { width: 100%; display: grid; grid-template-columns: 36px 1fr; gap: 10px; align-items: center; padding: 9px 8px; border: 1px solid transparent; border-radius: 9px; color: inherit; background: transparent; text-align: left; font-family: var(--font-ui, inherit); cursor: pointer; }
+:where(.roadmap) .topic-tab:hover { background: #fff1df; }
+:where(.roadmap) .topic-tab--active { border-color: #f0c49b; background: #fff0df; }
+:where(.roadmap) .topic-seal { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; color: #fff; background: #e26331; font-weight: 850; }
+:where(.roadmap) .topic-tab strong, :where(.roadmap) .topic-tab small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+:where(.roadmap) .topic-tab strong { font-size: .88rem; }
+:where(.roadmap) .topic-tab small { margin-top: 3px; color: #806f66; font-size: .71rem; }
+:where(.roadmap) .lesson-board { min-width: 0; }
+:where(.roadmap) .board-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; padding-bottom: 22px; border-bottom: 1px solid #ead5b7; }
+:where(.roadmap) .board-heading h2 { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1; }
+:where(.roadmap) .board-heading div > p:last-child { max-width: 630px; margin: 10px 0 0; color: #71645e; line-height: 1.6; }
+:where(.roadmap) .topic-progress { width: 150px; flex: 0 0 150px; display: grid; grid-template-columns: auto 1fr; gap: 3px 9px; align-items: baseline; color: #765f54; }
+:where(.roadmap) .topic-progress strong { color: #9f482a; font-family: var(--font-ui, inherit); font-size: 1.65rem; line-height: 1; }
+:where(.roadmap) .topic-progress span { font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+:where(.roadmap) .topic-progress i { grid-column: 1 / -1; height: 4px; overflow: hidden; background: #ecd8bb; }
+:where(.roadmap) .topic-progress b { display: block; height: 100%; background: #e26331; }
+:where(.roadmap) .lesson-trail { display: grid; margin-top: 8px; }
+:where(.roadmap) .lesson-stop { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid #ead5b7; }
+:where(.roadmap) .trail-marker { width: 30px; height: 30px; display: grid; place-items: center; margin-top: 6px; border: 1px solid #dfc4a4; border-radius: 50%; color: #8b705f; background: #fffaf1; font-size: .74rem; font-weight: 900; }
+:where(.roadmap) .lesson-stop--done .trail-marker { border-color: #e26331; color: #fff; background: #e26331; }
+:where(.roadmap) .lesson-card { min-width: 0; }
+:where(.roadmap) .lesson-meta { display: flex; flex-wrap: wrap; gap: 10px; color: #8d786c; font: 800 .67rem/1.2 ui-monospace, "Cascadia Code", monospace; letter-spacing: .05em; text-transform: uppercase; }
+:where(.roadmap) .lesson-card__main { display: flex; justify-content: space-between; align-items: end; gap: 22px; }
+:where(.roadmap) .lesson-card h3 { margin-top: 8px; font-size: clamp(1.18rem, 2vw, 1.45rem); }
+:where(.roadmap) .lesson-card p { max-width: 620px; margin: 6px 0 0; color: #71645e; font-size: .92rem; line-height: 1.5; }
+:where(.roadmap) .lesson-card a { min-width: max-content; display: inline-flex; gap: 11px; align-items: center; padding: 9px 0; color: #a44829; font-size: .84rem; font-weight: 900; text-decoration: none; }
+:where(.roadmap) .lesson-progress { height: 3px; margin-top: 13px; overflow: hidden; background: #ecd8bb; }
+:where(.roadmap) .lesson-progress i { display: block; height: 100%; background: #e26331; transition: width .2s ease; }
+:where(.roadmap) button:focus-visible, :where(.roadmap) a:focus-visible { outline: 3px solid rgba(216, 90, 43, .3); outline-offset: 3px; }
+@media (max-width: 800px) { :where(.roadmap) .learning-toolbar { align-items: flex-start; } :where(.roadmap) .learning-layout { grid-template-columns: 1fr; } :where(.roadmap) .topic-rail { position: static; grid-template-columns: repeat(2, minmax(0, 1fr)); } :where(.roadmap) .rail-label { grid-column: 1 / -1; } }
+@media (max-width: 560px) { :where(.roadmap) .topic-page { padding: 20px 15px 32px; } :where(.roadmap) .learning-toolbar { align-items: flex-start; flex-direction: column; } :where(.roadmap) .topic-rail { grid-template-columns: 1fr; } :where(.roadmap) .board-heading { align-items: flex-start; flex-direction: column; } :where(.roadmap) .topic-progress { width: 100%; } :where(.roadmap) .lesson-stop { grid-template-columns: 30px minmax(0, 1fr); gap: 10px; } :where(.roadmap) .trail-marker { width: 26px; height: 26px; } :where(.roadmap) .lesson-card__main { align-items: flex-start; flex-direction: column; gap: 4px; } :where(.roadmap) .lesson-card a { padding-bottom: 0; } }
+@media (prefers-reduced-motion: reduce) { :where(.roadmap) .lesson-progress i { transition: none; } }
+
+:where(.lesson-view) .lesson-page { width: min(1080px, 100%); min-height: calc(100dvh - 78px); display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 18px; margin: 0 auto; padding: clamp(20px, 3vw, 38px); }
+:where(.lesson-view) .lesson-page__header { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "back heading meta" "progress progress progress"; gap: 12px 20px; align-items: center; }
+:where(.lesson-view) .back-link, :where(.lesson-view) .primary-action, :where(.lesson-view) .secondary-action, :where(.lesson-view) .lesson-actions button { min-height: 42px; display: inline-flex; align-items: center; justify-content: center; padding: 0 14px; border: 1px solid #e6cda9; border-radius: 10px; background: #fffdf8; color: #403649; font: 800 .84rem/1 var(--font-ui, inherit); text-decoration: none; cursor: pointer; }
+:where(.lesson-view) .back-link { grid-area: back; }
+:where(.lesson-view) .lesson-heading { grid-area: heading; min-width: 0; }
+:where(.lesson-view) .lesson-heading p, :where(.lesson-view) .completion-panel__eyebrow { margin: 0 0 4px; color: #bb512a; font: 800 .69rem/1.25 ui-monospace, "Cascadia Code", monospace; letter-spacing: .11em; text-transform: uppercase; }
+:where(.lesson-view) h1, :where(.lesson-view) h2 { margin: 0; color: #2f2940; font-family: var(--font-ui, inherit); letter-spacing: -.035em; }
+:where(.lesson-view) h1 { font-size: clamp(1.7rem, 3.2vw, 2.45rem); line-height: 1.05; }
+:where(.lesson-view) .header-meta { grid-area: meta; display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 6px; }
+:where(.lesson-view) .header-meta span { padding: 6px 9px; border: 1px solid #ecd9bb; border-radius: 999px; color: #75665c; background: #fffaf0; font-size: .76rem; white-space: nowrap; }
+:where(.lesson-view) .page-progress { grid-area: progress; height: 5px; overflow: hidden; background: #ecd9bb; }
+:where(.lesson-view) .page-progress i { display: block; height: 100%; background: #ed6a32; transition: width .22s ease; }
+:where(.lesson-view) .study-sheet, :where(.lesson-view) .completion-panel { min-height: 0; border: 1px solid #ead4b3; border-radius: 12px; background: #fffdf8; }
+:where(.lesson-view) .study-sheet { display: grid; grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
+:where(.lesson-view) .study-sheet__context { min-height: 44px; display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 0 20px; border-bottom: 1px solid #f0dfc5; color: #806c5d; font: 800 .7rem/1 ui-monospace, "Cascadia Code", monospace; letter-spacing: .08em; text-transform: uppercase; }
+:where(.lesson-view) .study-sheet__body { position: relative; min-height: 0; display: grid; align-content: center; justify-items: center; padding: clamp(28px, 5vw, 64px); text-align: center; }
+:where(.lesson-view) .item-type { display: inline-flex; gap: 7px; align-items: center; margin-bottom: 14px; padding: 5px 10px 5px 6px; border: 1px solid #f1c9a7; border-radius: 999px; color: #9b4829; background: #fff1e4; font-size: .68rem; font-weight: 900; letter-spacing: .07em; text-transform: uppercase; }
+:where(.lesson-view) .item-type strong { width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; color: #fff; background: #e46431; font-size: .9rem; }
+:where(.lesson-view) .item-type--kanji { color: #4c3a68; border-color: #d8c8e5; background: #f4eff9; }
+:where(.lesson-view) .item-type--kanji strong { background: #4c3a68; }
+:where(.lesson-view) .speak { position: absolute; top: 18px; right: 18px; width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #ead4b3; border-radius: 50%; color: #5a4776; background: #fffaf1; cursor: pointer; }
+:where(.lesson-view) .speak--active { color: #fff; border-color: #e46431; background: #e46431; }
+:where(.lesson-view) .study-sheet h2 { max-width: 100%; overflow-wrap: anywhere; font-size: clamp(3.3rem, 10vh, 6.5rem); font-weight: 500; line-height: .95; }
+:where(.lesson-view) .reading { margin: 9px 0 0; color: #c7532c; font-size: clamp(1rem, 2.3vh, 1.22rem); }
+:where(.lesson-view) .meaning { margin: 13px 0 0; font-size: clamp(1.05rem, 2.8vh, 1.35rem); font-weight: 650; }
+:where(.lesson-view) .kanji-readings { width: min(100%, 640px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 16px 0 0; text-align: left; }
+:where(.lesson-view) .kanji-readings div { min-width: 0; padding: 10px; background: #faf6fd; border: 1px solid #e2d6ec; }
+:where(.lesson-view) .kanji-readings dt { color: #78688c; font-size: .61rem; font-weight: 900; letter-spacing: .07em; text-transform: uppercase; }
+:where(.lesson-view) .kanji-readings dd { margin: 4px 0 0; overflow: hidden; color: #453458; font-size: .84rem; font-weight: 800; text-overflow: ellipsis; white-space: nowrap; }
+:where(.lesson-view) blockquote { width: min(100%, 630px); display: grid; gap: 4px; margin: 18px 0 0; padding: 12px 14px; border-left: 3px solid #e46431; background: #fff5e8; text-align: left; font-size: .91rem; }
+:where(.lesson-view) blockquote strong, :where(.lesson-view) blockquote span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+:where(.lesson-view) blockquote span { color: #796b62; }
+:where(.lesson-view) .lesson-actions { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; }
+:where(.lesson-view) .lesson-actions p { margin: 0; color: #78675f; font-size: .83rem; font-weight: 750; text-align: center; }
+:where(.lesson-view) .next-action, :where(.lesson-view) .primary-action { color: #fff !important; border-color: #d85a2b !important; background: #d85a2b !important; }
+:where(.lesson-view) .previous-action:disabled { opacity: .45; cursor: not-allowed; }
+:where(.lesson-view) .completion-panel { align-self: center; width: min(680px, 100%); display: grid; justify-items: center; margin: auto; padding: clamp(30px, 6vw, 58px); text-align: center; }
+:where(.lesson-view) .completion-panel__mark { width: 58px; height: 58px; display: grid; place-items: center; margin-bottom: 20px; border: 1px solid #efbd96; border-radius: 50%; color: #a74625; background: #fff0df; font-size: 1.7rem; font-weight: 900; }
+:where(.lesson-view) .completion-panel h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+:where(.lesson-view) .completion-panel__description { max-width: 510px; margin: 14px 0 0; color: #6f625c; line-height: 1.65; }
+:where(.lesson-view) .completion-panel__stats { width: min(100%, 440px); display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 26px 0 0; border-block: 1px solid #eedcc3; }
+:where(.lesson-view) .completion-panel__stats div { padding: 13px; }
+:where(.lesson-view) .completion-panel__stats div + div { border-left: 1px solid #eedcc3; }
+:where(.lesson-view) .completion-panel__stats dt { color: #8a7566; font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; }
+:where(.lesson-view) .completion-panel__stats dd { margin: 5px 0 0; color: #3a3044; font-size: 1.05rem; font-weight: 850; }
+:where(.lesson-view) .completion-panel__sync { min-height: 20px; margin: 18px 0 0; color: #66715d; font-size: .84rem; font-weight: 700; }
+:where(.lesson-view) .completion-panel__sync--error { color: #a6412a; }
+:where(.lesson-view) .completion-panel__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 10px; }
+:where(.lesson-view) .status { margin: 0; padding: 18px; border: 1px solid #eedcc3; color: #74645e; background: #fffaf1; }
+:where(.lesson-view) .status--error { color: #942f29; border-color: #efc4b4; background: #fff0eb; }
+:where(.lesson-view) button:focus-visible, :where(.lesson-view) a:focus-visible { outline: 3px solid rgba(216, 90, 43, .32); outline-offset: 3px; }
+@media (max-width: 700px) { :where(.lesson-view) .lesson-page { min-height: calc(100dvh - 68px); padding: 18px 16px 24px; } :where(.lesson-view) .lesson-page__header { grid-template-columns: 1fr auto; grid-template-areas: "back meta" "heading heading" "progress progress"; gap: 14px 10px; } :where(.lesson-view) .header-meta span { padding-inline: 7px; } :where(.lesson-view) .study-sheet__body { min-height: 420px; padding: 54px 20px 28px; } :where(.lesson-view) .kanji-readings { grid-template-columns: 1fr; } :where(.lesson-view) .lesson-actions { grid-template-columns: 1fr 1fr; position: sticky; bottom: 0; padding-top: 12px; background: #fff7e8; } :where(.lesson-view) .lesson-actions p { grid-column: 1 / -1; grid-row: 1; } :where(.lesson-view) .completion-panel { padding: 34px 22px; } }
+@media (prefers-reduced-motion: reduce) { :where(.lesson-view) .page-progress i { transition: none; } }

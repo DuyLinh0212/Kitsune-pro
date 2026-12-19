@@ -24,12 +24,14 @@ public static class InfrastructureDependencyInjection
         IConfiguration configuration,
         JwtSecuritySettings jwtSettings)
     {
-        var rawConnection = Environment.GetEnvironmentVariable("DATABASE_URL")
-            ?? configuration.GetConnectionString("DefaultConnection")
-            ?? string.Empty;
+        var (normalized, databaseTarget) = PostgresConnectionStringResolver.ResolveTargetConnectionString(
+            Environment.GetEnvironmentVariable("DATABASE_TARGET") ?? configuration["Database:Target"],
+            Environment.GetEnvironmentVariable("DATABASE_URL_LOCAL"),
+            Environment.GetEnvironmentVariable("DATABASE_URL_STAGING"),
+            Environment.GetEnvironmentVariable("DATABASE_URL"),
+            configuration.GetConnectionString("DefaultConnection"));
 
-        var normalized = PostgresConnectionStringResolver.NormalizeConnectionString(rawConnection);
-        var environment = configuration["ASPNETCORE_ENVIRONMENT"] ?? "Development";
+        var environment = $"{configuration["ASPNETCORE_ENVIRONMENT"] ?? "Development"} ({databaseTarget})";
 
         services.AddSingleton(jwtSettings);
         services.AddSingleton<IPasswordHashService, PasswordHashService>();
