@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Kitsune.Shared.Domain\Kitsune.Shared.Domain.csproj" />
+  </ItemGroup>
+</Project>

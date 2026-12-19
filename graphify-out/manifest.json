@@ -1,0 +1,800 @@
+{
+  "ai-service/app/__init__.py": {
+    "mtime": 1797671648.121088,
+    "seen": 1797673456.604209,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "ai-service/app/core/__init__.py": {
+    "mtime": 1797671648.1448896,
+    "seen": 1797673456.604219,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "ai-service/app/core/config.py": {
+    "mtime": 1797671625.2477884,
+    "seen": 1797673456.6042213,
+    "ast_hash": "b77ae3313855129ea078e84251f86d65",
+    "semantic_hash": "b77ae3313855129ea078e84251f86d65"
+  },
+  "ai-service/app/main.py": {
+    "mtime": 1797671625.228766,
+    "seen": 1797673456.6042228,
+    "ast_hash": "dd847af96e515ebf320d0502c41a1adf",
+    "semantic_hash": "dd847af96e515ebf320d0502c41a1adf"
+  },
+  "ai-service/app/routers/__init__.py": {
+    "mtime": 1797671648.1643639,
+    "seen": 1797673456.604224,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "ai-service/app/routers/health.py": {
+    "mtime": 1797671625.2680326,
+    "seen": 1797673456.604225,
+    "ast_hash": "86b2a070fa6e539ca016e7255111d081",
+    "semantic_hash": "86b2a070fa6e539ca016e7255111d081"
+  },
+  "ai-service/pyproject.toml": {
+    "mtime": 1797671625.309823,
+    "seen": 1797673456.6042266,
+    "ast_hash": "aea100a1663932eb5b4155f0fe6f9044",
+    "semantic_hash": "aea100a1663932eb5b4155f0fe6f9044"
+  },
+  "backend/Kitsune.slnx": {
+    "mtime": 1797671784.591659,
+    "seen": 1797673456.6042273,
+    "ast_hash": "157d221c0f3bd73dff9f0b536ead936f",
+    "semantic_hash": "157d221c0f3bd73dff9f0b536ead936f"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Application/Abstractions/IDatabaseAbstractions.cs": {
+    "mtime": 1797671785.0981958,
+    "seen": 1797673456.6042285,
+    "ast_hash": "d7d0b4bc9f6932a2af0887dbe5f45d14",
+    "semantic_hash": "d7d0b4bc9f6932a2af0887dbe5f45d14"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Application/Kitsune.Shared.Application.csproj": {
+    "mtime": 1797671784.8626893,
+    "seen": 1797673456.6042297,
+    "ast_hash": "9fbcf4d99f8a8d790d6d345aff6435c3",
+    "semantic_hash": "9fbcf4d99f8a8d790d6d345aff6435c3"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Application/Pagination/PagedResult.cs": {
+    "mtime": 1797671784.9649181,
+    "seen": 1797673456.6042314,
+    "ast_hash": "bdea5ccbdf25e6405214866d375dcf03",
+    "semantic_hash": "bdea5ccbdf25e6405214866d375dcf03"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Domain/Enums/KitsuneEnums.cs": {
+    "mtime": 1797671784.7991996,
+    "seen": 1797673456.6042325,
+    "ast_hash": "96beb9b31e5d895c0d0d65a7061df4d3",
+    "semantic_hash": "96beb9b31e5d895c0d0d65a7061df4d3"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Domain/Kitsune.Shared.Domain.csproj": {
+    "mtime": 1797671784.7148993,
+    "seen": 1797673456.6042335,
+    "ast_hash": "d1de05d6f98bfe8c0ca911e23e0c56d1",
+    "semantic_hash": "d1de05d6f98bfe8c0ca911e23e0c56d1"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Domain/Primitives/Result.cs": {
+    "mtime": 1797671784.760293,
+    "seen": 1797673456.6042345,
+    "ast_hash": "ab0fa7f939584d036156041b3ed3d712",
+    "semantic_hash": "ab0fa7f939584d036156041b3ed3d712"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Infrastructure/Health/PostgresSystemHealthService.cs": {
+    "mtime": 1797671804.7221603,
+    "seen": 1797673456.6042354,
+    "ast_hash": "decad13e62ec59b6d07e6653e0f52ecf",
+    "semantic_hash": "decad13e62ec59b6d07e6653e0f52ecf"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Infrastructure/Kitsune.Shared.Infrastructure.csproj": {
+    "mtime": 1797671804.5230465,
+    "seen": 1797673456.6042366,
+    "ast_hash": "532f9dcd921faba0e697aae1cc5da8aa",
+    "semantic_hash": "532f9dcd921faba0e697aae1cc5da8aa"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Infrastructure/Persistence/NpgsqlConnectionFactory.cs": {
+    "mtime": 1797671804.588081,
+    "seen": 1797673456.6042373,
+    "ast_hash": "b0d9630345f71ce39308da9d8b686fb8",
+    "semantic_hash": "b0d9630345f71ce39308da9d8b686fb8"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Infrastructure/Persistence/PostgresConnectionStringResolver.cs": {
+    "mtime": 1797671804.5524595,
+    "seen": 1797673456.6042383,
+    "ast_hash": "db62b2bbbb4b094b4e8621c482fa2b8f",
+    "semantic_hash": "db62b2bbbb4b094b4e8621c482fa2b8f"
+  },
+  "backend/src/BuildingBlocks/Kitsune.Shared.Infrastructure/SharedInfrastructureDependencyInjection.cs": {
+    "mtime": 1797671804.7602887,
+    "seen": 1797673456.6042397,
+    "ast_hash": "fac123b88b080b282ba60613c7c98947",
+    "semantic_hash": "fac123b88b080b282ba60613c7c98947"
+  },
+  "backend/src/Kitsune.Api/Configuration/DotEnvLoader.cs": {
+    "mtime": 1797672122.2952178,
+    "seen": 1797673456.6042404,
+    "ast_hash": "af93c6fcba97c264dedc62b12baf1742",
+    "semantic_hash": "af93c6fcba97c264dedc62b12baf1742"
+  },
+  "backend/src/Kitsune.Api/Endpoints/SystemEndpoints.cs": {
+    "mtime": 1797672122.3900566,
+    "seen": 1797673456.6042414,
+    "ast_hash": "2306f8e95d7e1fbd7c9efc398a7cfc87",
+    "semantic_hash": "2306f8e95d7e1fbd7c9efc398a7cfc87"
+  },
+  "backend/src/Kitsune.Api/Kitsune.Api.csproj": {
+    "mtime": 1797672122.258191,
+    "seen": 1797673456.6042423,
+    "ast_hash": "62e5e8913fa6d54b10487ffa97ea4309",
+    "semantic_hash": "62e5e8913fa6d54b10487ffa97ea4309"
+  },
+  "backend/src/Kitsune.Api/Middleware/GlobalExceptionHandler.cs": {
+    "mtime": 1797672122.336498,
+    "seen": 1797673456.6042445,
+    "ast_hash": "94a2e14d8fd81bbf8c898f69a3846830",
+    "semantic_hash": "94a2e14d8fd81bbf8c898f69a3846830"
+  },
+  "backend/src/Kitsune.Api/Program.cs": {
+    "mtime": 1797672122.428059,
+    "seen": 1797673456.6042452,
+    "ast_hash": "d76151d49f474a1e532b501e1e7bd1a8",
+    "semantic_hash": "d76151d49f474a1e532b501e1e7bd1a8"
+  },
+  "backend/src/Kitsune.Api/appsettings.json": {
+    "mtime": 1797672122.4680579,
+    "seen": 1797673456.6042466,
+    "ast_hash": "917e0fc9aecbc6adc693a6b99cf0a32c",
+    "semantic_hash": "917e0fc9aecbc6adc693a6b99cf0a32c"
+  },
+  "backend/src/Modules/Assessment/Kitsune.Modules.Assessment.Application/AssessmentUseCases.cs": {
+    "mtime": 1797672083.7977374,
+    "seen": 1797673456.6042476,
+    "ast_hash": "b28003811cdf16c62b9e29e2815b2d8f",
+    "semantic_hash": "b28003811cdf16c62b9e29e2815b2d8f"
+  },
+  "backend/src/Modules/Assessment/Kitsune.Modules.Assessment.Application/Kitsune.Modules.Assessment.Application.csproj": {
+    "mtime": 1797672083.7252176,
+    "seen": 1797673456.6042483,
+    "ast_hash": "d9b8e9e3b97692caa9596307a3d191dd",
+    "semantic_hash": "d9b8e9e3b97692caa9596307a3d191dd"
+  },
+  "backend/src/Modules/Assessment/Kitsune.Modules.Assessment.Domain/AssessmentEntities.cs": {
+    "mtime": 1797672083.659598,
+    "seen": 1797673456.6042497,
+    "ast_hash": "5646888259d9bbcefacc530026222ab1",
+    "semantic_hash": "5646888259d9bbcefacc530026222ab1"
+  },
+  "backend/src/Modules/Assessment/Kitsune.Modules.Assessment.Domain/Kitsune.Modules.Assessment.Domain.csproj": {
+    "mtime": 1797672083.5740619,
+    "seen": 1797673456.6042507,
+    "ast_hash": "09c655b2a830603186de66a227727b0a",
+    "semantic_hash": "09c655b2a830603186de66a227727b0a"
+  },
+  "backend/src/Modules/Assessment/Kitsune.Modules.Assessment.Infrastructure/AssessmentInfrastructure.cs": {
+    "mtime": 1797672083.904813,
+    "seen": 1797673456.6042516,
+    "ast_hash": "461f99b40b2ed0854bb90494426d4de8",
+    "semantic_hash": "461f99b40b2ed0854bb90494426d4de8"
+  },
+  "backend/src/Modules/Assessment/Kitsune.Modules.Assessment.Infrastructure/Kitsune.Modules.Assessment.Infrastructure.csproj": {
+    "mtime": 1797672083.8582058,
+    "seen": 1797673456.6042526,
+    "ast_hash": "60d3d39d62ccb79f5d731082c6a58fbd",
+    "semantic_hash": "60d3d39d62ccb79f5d731082c6a58fbd"
+  },
+  "backend/src/Modules/Assessment/Kitsune.Modules.Assessment.Presentation/AssessmentEndpoints.cs": {
+    "mtime": 1797672084.0283444,
+    "seen": 1797673456.6042538,
+    "ast_hash": "5416d0c245f9e7206681e768a01ef348",
+    "semantic_hash": "5416d0c245f9e7206681e768a01ef348"
+  },
+  "backend/src/Modules/Assessment/Kitsune.Modules.Assessment.Presentation/Kitsune.Modules.Assessment.Presentation.csproj": {
+    "mtime": 1797672083.9538088,
+    "seen": 1797673456.6042547,
+    "ast_hash": "acea8ad962ba11ecdf2d6c87daee18a7",
+    "semantic_hash": "acea8ad962ba11ecdf2d6c87daee18a7"
+  },
+  "backend/src/Modules/Community/Kitsune.Modules.Community.Application/CommunityUseCases.cs": {
+    "mtime": 1797672102.2529352,
+    "seen": 1797673456.6042557,
+    "ast_hash": "c01240c8da55fed56094473d9e22f4da",
+    "semantic_hash": "c01240c8da55fed56094473d9e22f4da"
+  },
+  "backend/src/Modules/Community/Kitsune.Modules.Community.Application/Kitsune.Modules.Community.Application.csproj": {
+    "mtime": 1797672102.2127123,
+    "seen": 1797673456.6042569,
+    "ast_hash": "5c4b1610bf93afb04a527f6327ca28f8",
+    "semantic_hash": "5c4b1610bf93afb04a527f6327ca28f8"
+  },
+  "backend/src/Modules/Community/Kitsune.Modules.Community.Domain/CommunityEntities.cs": {
+    "mtime": 1797672102.1658795,
+    "seen": 1797673456.6042578,
+    "ast_hash": "a37e0992a4a84b63235952dfd27269f3",
+    "semantic_hash": "a37e0992a4a84b63235952dfd27269f3"
+  },
+  "backend/src/Modules/Community/Kitsune.Modules.Community.Domain/Kitsune.Modules.Community.Domain.csproj": {
+    "mtime": 1797672102.120885,
+    "seen": 1797673456.6042588,
+    "ast_hash": "09c655b2a830603186de66a227727b0a",
+    "semantic_hash": "09c655b2a830603186de66a227727b0a"
+  },
+  "backend/src/Modules/Community/Kitsune.Modules.Community.Infrastructure/CommunityInfrastructure.cs": {
+    "mtime": 1797672102.3719893,
+    "seen": 1797673456.6042595,
+    "ast_hash": "92fc4f12d738bab5e683c40f7b15f4bf",
+    "semantic_hash": "92fc4f12d738bab5e683c40f7b15f4bf"
+  },
+  "backend/src/Modules/Community/Kitsune.Modules.Community.Infrastructure/Kitsune.Modules.Community.Infrastructure.csproj": {
+    "mtime": 1797672102.298939,
+    "seen": 1797673456.6042607,
+    "ast_hash": "90a3916375bf1130107ec6ff2720cbaa",
+    "semantic_hash": "90a3916375bf1130107ec6ff2720cbaa"
+  },
+  "backend/src/Modules/Community/Kitsune.Modules.Community.Presentation/CommunityEndpoints.cs": {
+    "mtime": 1797672102.4834714,
+    "seen": 1797673456.6042616,
+    "ast_hash": "dcaf6cccc60cfd3226abae08534106ab",
+    "semantic_hash": "dcaf6cccc60cfd3226abae08534106ab"
+  },
+  "backend/src/Modules/Community/Kitsune.Modules.Community.Presentation/Kitsune.Modules.Community.Presentation.csproj": {
+    "mtime": 1797672102.4199982,
+    "seen": 1797673456.6042626,
+    "ast_hash": "3bd5dec4d64f79d9e6356e23e8ad3844",
+    "semantic_hash": "3bd5dec4d64f79d9e6356e23e8ad3844"
+  },
+  "backend/src/Modules/Dictionary/Kitsune.Modules.Dictionary.Application/DictionaryUseCases.cs": {
+    "mtime": 1797672035.6680605,
+    "seen": 1797673456.6042638,
+    "ast_hash": "63be474ed5188679b914e62e76724389",
+    "semantic_hash": "63be474ed5188679b914e62e76724389"
+  },
+  "backend/src/Modules/Dictionary/Kitsune.Modules.Dictionary.Application/Kitsune.Modules.Dictionary.Application.csproj": {
+    "mtime": 1797672035.6331868,
+    "seen": 1797673456.6042647,
+    "ast_hash": "9fdfa16323d399c44c176dd7ca80ce50",
+    "semantic_hash": "9fdfa16323d399c44c176dd7ca80ce50"
+  },
+  "backend/src/Modules/Dictionary/Kitsune.Modules.Dictionary.Domain/DictionaryEntities.cs": {
+    "mtime": 1797672035.598539,
+    "seen": 1797673456.6042662,
+    "ast_hash": "27b34b112c39529e11e2bc3d9d655232",
+    "semantic_hash": "27b34b112c39529e11e2bc3d9d655232"
+  },
+  "backend/src/Modules/Dictionary/Kitsune.Modules.Dictionary.Domain/Kitsune.Modules.Dictionary.Domain.csproj": {
+    "mtime": 1797672035.5538378,
+    "seen": 1797673456.6042674,
+    "ast_hash": "09c655b2a830603186de66a227727b0a",
+    "semantic_hash": "09c655b2a830603186de66a227727b0a"
+  },
+  "backend/src/Modules/Dictionary/Kitsune.Modules.Dictionary.Infrastructure/DictionaryInfrastructure.cs": {
+    "mtime": 1797672035.7455566,
+    "seen": 1797673456.6042683,
+    "ast_hash": "0a9f1e3fa773c4c30b5d94c779fd5855",
+    "semantic_hash": "0a9f1e3fa773c4c30b5d94c779fd5855"
+  },
+  "backend/src/Modules/Dictionary/Kitsune.Modules.Dictionary.Infrastructure/Kitsune.Modules.Dictionary.Infrastructure.csproj": {
+    "mtime": 1797672035.7035851,
+    "seen": 1797673456.604269,
+    "ast_hash": "455c4e722f48b3774b301ba56eea124c",
+    "semantic_hash": "455c4e722f48b3774b301ba56eea124c"
+  },
+  "backend/src/Modules/Dictionary/Kitsune.Modules.Dictionary.Presentation/DictionaryEndpoints.cs": {
+    "mtime": 1797672035.8309927,
+    "seen": 1797673456.6042702,
+    "ast_hash": "f917acc4f84a49f06f026190093c7d4f",
+    "semantic_hash": "f917acc4f84a49f06f026190093c7d4f"
+  },
+  "backend/src/Modules/Dictionary/Kitsune.Modules.Dictionary.Presentation/Kitsune.Modules.Dictionary.Presentation.csproj": {
+    "mtime": 1797672035.7833016,
+    "seen": 1797673456.6042714,
+    "ast_hash": "b57f4339acf13f4fb45c237a4546484d",
+    "semantic_hash": "b57f4339acf13f4fb45c237a4546484d"
+  },
+  "backend/src/Modules/Identity/Kitsune.Modules.Identity.Application/IdentityUseCases.cs": {
+    "mtime": 1797671839.5650942,
+    "seen": 1797673456.6042724,
+    "ast_hash": "003f1c33b9db39cf0d7870dbbd433859",
+    "semantic_hash": "003f1c33b9db39cf0d7870dbbd433859"
+  },
+  "backend/src/Modules/Identity/Kitsune.Modules.Identity.Application/Kitsune.Modules.Identity.Application.csproj": {
+    "mtime": 1797671839.534714,
+    "seen": 1797673456.6042733,
+    "ast_hash": "e14e2f2bb750ff7141e659ff948468fa",
+    "semantic_hash": "e14e2f2bb750ff7141e659ff948468fa"
+  },
+  "backend/src/Modules/Identity/Kitsune.Modules.Identity.Domain/Entities/UserAccount.cs": {
+    "mtime": 1797671839.503713,
+    "seen": 1797673456.6042743,
+    "ast_hash": "907c0ca8300be6a8d35f337349b9c958",
+    "semantic_hash": "907c0ca8300be6a8d35f337349b9c958"
+  },
+  "backend/src/Modules/Identity/Kitsune.Modules.Identity.Domain/Kitsune.Modules.Identity.Domain.csproj": {
+    "mtime": 1797671839.4722009,
+    "seen": 1797673456.6042752,
+    "ast_hash": "09c655b2a830603186de66a227727b0a",
+    "semantic_hash": "09c655b2a830603186de66a227727b0a"
+  },
+  "backend/src/Modules/Identity/Kitsune.Modules.Identity.Infrastructure/IdentityInfrastructure.cs": {
+    "mtime": 1797671839.6355102,
+    "seen": 1797673456.6042762,
+    "ast_hash": "be658427ca028ecc9ea4bc3c674d2e30",
+    "semantic_hash": "be658427ca028ecc9ea4bc3c674d2e30"
+  },
+  "backend/src/Modules/Identity/Kitsune.Modules.Identity.Infrastructure/Kitsune.Modules.Identity.Infrastructure.csproj": {
+    "mtime": 1797671839.5994744,
+    "seen": 1797673456.604277,
+    "ast_hash": "db3545fb64e23ee08bf571f05004ac4a",
+    "semantic_hash": "db3545fb64e23ee08bf571f05004ac4a"
+  },
+  "backend/src/Modules/Identity/Kitsune.Modules.Identity.Presentation/IdentityEndpoints.cs": {
+    "mtime": 1797671839.7034767,
+    "seen": 1797673456.6042783,
+    "ast_hash": "f953df36329956bd5ec20f9c9c6121c6",
+    "semantic_hash": "f953df36329956bd5ec20f9c9c6121c6"
+  },
+  "backend/src/Modules/Identity/Kitsune.Modules.Identity.Presentation/Kitsune.Modules.Identity.Presentation.csproj": {
+    "mtime": 1797671839.6664772,
+    "seen": 1797673456.6042793,
+    "ast_hash": "201d4e4fe1ac7c0d6af32d9af3858032",
+    "semantic_hash": "201d4e4fe1ac7c0d6af32d9af3858032"
+  },
+  "backend/src/Modules/Learning/Kitsune.Modules.Learning.Application/Kitsune.Modules.Learning.Application.csproj": {
+    "mtime": 1797672055.8046813,
+    "seen": 1797673456.60428,
+    "ast_hash": "f47264db596a532ff10de3787244b9a9",
+    "semantic_hash": "f47264db596a532ff10de3787244b9a9"
+  },
+  "backend/src/Modules/Learning/Kitsune.Modules.Learning.Application/LearningUseCases.cs": {
+    "mtime": 1797672055.8571992,
+    "seen": 1797673456.6042812,
+    "ast_hash": "61dbf26465652687cfa2df8a24f88315",
+    "semantic_hash": "61dbf26465652687cfa2df8a24f88315"
+  },
+  "backend/src/Modules/Learning/Kitsune.Modules.Learning.Domain/Kitsune.Modules.Learning.Domain.csproj": {
+    "mtime": 1797672055.7151518,
+    "seen": 1797673456.6042821,
+    "ast_hash": "09c655b2a830603186de66a227727b0a",
+    "semantic_hash": "09c655b2a830603186de66a227727b0a"
+  },
+  "backend/src/Modules/Learning/Kitsune.Modules.Learning.Domain/LearningEntities.cs": {
+    "mtime": 1797672055.7580626,
+    "seen": 1797673456.604283,
+    "ast_hash": "507abe52153382c6a787e068053d2d8e",
+    "semantic_hash": "507abe52153382c6a787e068053d2d8e"
+  },
+  "backend/src/Modules/Learning/Kitsune.Modules.Learning.Infrastructure/Kitsune.Modules.Learning.Infrastructure.csproj": {
+    "mtime": 1797672055.9081748,
+    "seen": 1797673456.604284,
+    "ast_hash": "a12a3bd97dfedabd1f1e4656bd33d9da",
+    "semantic_hash": "a12a3bd97dfedabd1f1e4656bd33d9da"
+  },
+  "backend/src/Modules/Learning/Kitsune.Modules.Learning.Infrastructure/LearningInfrastructure.cs": {
+    "mtime": 1797672055.982209,
+    "seen": 1797673456.6042852,
+    "ast_hash": "5f792e07fa775de860448b5f26f366b6",
+    "semantic_hash": "5f792e07fa775de860448b5f26f366b6"
+  },
+  "backend/src/Modules/Learning/Kitsune.Modules.Learning.Presentation/Kitsune.Modules.Learning.Presentation.csproj": {
+    "mtime": 1797672056.0317373,
+    "seen": 1797673456.6042862,
+    "ast_hash": "25d42866471932f75047f227e11994fc",
+    "semantic_hash": "25d42866471932f75047f227e11994fc"
+  },
+  "backend/src/Modules/Learning/Kitsune.Modules.Learning.Presentation/LearningEndpoints.cs": {
+    "mtime": 1797672056.078735,
+    "seen": 1797673456.604287,
+    "ast_hash": "0e2c299fd331d73b655bec979982c42d",
+    "semantic_hash": "0e2c299fd331d73b655bec979982c42d"
+  },
+  "backend/tests/Kitsune.Api.Tests/Kitsune.Api.Tests.csproj": {
+    "mtime": 1797672122.5075724,
+    "seen": 1797673456.604288,
+    "ast_hash": "220e0ebfc5da53809b0ccd6b2f81f24a",
+    "semantic_hash": "220e0ebfc5da53809b0ccd6b2f81f24a"
+  },
+  "backend/tests/Kitsune.Api.Tests/SharedBuildingBlocksTests.cs": {
+    "mtime": 1797672122.5551045,
+    "seen": 1797673456.604289,
+    "ast_hash": "8111c645b6be0a74189e54e9f6c8daf5",
+    "semantic_hash": "8111c645b6be0a74189e54e9f6c8daf5"
+  },
+  "frontend/Kitsune.App/app.json": {
+    "mtime": 1797672566.248367,
+    "seen": 1797673456.6042898,
+    "ast_hash": "d27ad1191711734b5875d80f2dca91dc",
+    "semantic_hash": "d27ad1191711734b5875d80f2dca91dc"
+  },
+  "frontend/Kitsune.App/assets/lottie/happy-fox.json": {
+    "mtime": 1787301431.4727888,
+    "seen": 1797673456.6042907,
+    "ast_hash": "0a2a9d2fdf719cb0d642cdb30afc6376",
+    "semantic_hash": "0a2a9d2fdf719cb0d642cdb30afc6376"
+  },
+  "frontend/Kitsune.App/babel.config.js": {
+    "mtime": 1797672566.484966,
+    "seen": 1797673456.6042922,
+    "ast_hash": "8fc7a520543679a79421ba4e2dbcfe90",
+    "semantic_hash": "8fc7a520543679a79421ba4e2dbcfe90"
+  },
+  "frontend/Kitsune.App/index.ts": {
+    "mtime": 1797672566.5960376,
+    "seen": 1797673456.6042929,
+    "ast_hash": "6c3effc587b903cf597c72f66a34ac80",
+    "semantic_hash": "6c3effc587b903cf597c72f66a34ac80"
+  },
+  "frontend/Kitsune.App/package.json": {
+    "mtime": 1797672566.2003655,
+    "seen": 1797673456.6042938,
+    "ast_hash": "3743d9f40a21452630f1ea9966d973e2",
+    "semantic_hash": "3743d9f40a21452630f1ea9966d973e2"
+  },
+  "frontend/Kitsune.App/src/app/App.tsx": {
+    "mtime": 1797672639.8843505,
+    "seen": 1797673456.6042953,
+    "ast_hash": "b73394eb991b23f7d2518448a42463ad",
+    "semantic_hash": "b73394eb991b23f7d2518448a42463ad"
+  },
+  "frontend/Kitsune.App/src/entities/kitsune/api/mobileApi.ts": {
+    "mtime": 1797672639.4864132,
+    "seen": 1797673456.604296,
+    "ast_hash": "4464b8271370cf9b4b6e3d418375fd3e",
+    "semantic_hash": "4464b8271370cf9b4b6e3d418375fd3e"
+  },
+  "frontend/Kitsune.App/src/features/language-switcher/ui/MobileLanguageBar.tsx": {
+    "mtime": 1797672639.5523717,
+    "seen": 1797673456.6042972,
+    "ast_hash": "29ea36d4366f4409f74b6e1060c8897d",
+    "semantic_hash": "29ea36d4366f4409f74b6e1060c8897d"
+  },
+  "frontend/Kitsune.App/src/pages/screens/MobileScreens.tsx": {
+    "mtime": 1797672639.8273506,
+    "seen": 1797673456.6042979,
+    "ast_hash": "5e0140b2c5943f584dbd05fc5f6a335a",
+    "semantic_hash": "5e0140b2c5943f584dbd05fc5f6a335a"
+  },
+  "frontend/Kitsune.App/src/shared/api/httpClient.ts": {
+    "mtime": 1797672601.5812798,
+    "seen": 1797673456.604299,
+    "ast_hash": "2688ef83f408df5dcdde29bdd9d24b0d",
+    "semantic_hash": "2688ef83f408df5dcdde29bdd9d24b0d"
+  },
+  "frontend/Kitsune.App/src/shared/config/enums.ts": {
+    "mtime": 1797672601.5187166,
+    "seen": 1797673456.6043003,
+    "ast_hash": "d5ed3eb8f8c2ab7eb80ce9a77eb7dd9d",
+    "semantic_hash": "d5ed3eb8f8c2ab7eb80ce9a77eb7dd9d"
+  },
+  "frontend/Kitsune.App/src/shared/config/theme.ts": {
+    "mtime": 1797672601.4555726,
+    "seen": 1797673456.6043015,
+    "ast_hash": "ad1160ea8c27d7013cff6725286b41dc",
+    "semantic_hash": "ad1160ea8c27d7013cff6725286b41dc"
+  },
+  "frontend/Kitsune.App/src/shared/i18n/I18nContext.tsx": {
+    "mtime": 1797672601.7339408,
+    "seen": 1797673456.6043026,
+    "ast_hash": "95f8e58b3ccbe22f9495686b3ffaa4e9",
+    "semantic_hash": "95f8e58b3ccbe22f9495686b3ffaa4e9"
+  },
+  "frontend/Kitsune.App/src/shared/i18n/messages.ts": {
+    "mtime": 1797672601.6790867,
+    "seen": 1797673456.6043036,
+    "ast_hash": "609a99ca67840f4ef33e81701b57f160",
+    "semantic_hash": "609a99ca67840f4ef33e81701b57f160"
+  },
+  "frontend/Kitsune.App/src/shared/ui/EmptyState.tsx": {
+    "mtime": 1797672601.9399123,
+    "seen": 1797673456.6043046,
+    "ast_hash": "51986b48a805c78e2e4a3661aa9af83f",
+    "semantic_hash": "51986b48a805c78e2e4a3661aa9af83f"
+  },
+  "frontend/Kitsune.App/src/shared/ui/LoadingFox.tsx": {
+    "mtime": 1797672601.8798628,
+    "seen": 1797673456.604306,
+    "ast_hash": "ecabbda62408b377540c538c78a8bdc8",
+    "semantic_hash": "ecabbda62408b377540c538c78a8bdc8"
+  },
+  "frontend/Kitsune.App/src/shared/ui/icons/MobileIcons.tsx": {
+    "mtime": 1797672601.7993903,
+    "seen": 1797673456.6043067,
+    "ast_hash": "6e72b9077cd6dc26a0a985195fe9b674",
+    "semantic_hash": "6e72b9077cd6dc26a0a985195fe9b674"
+  },
+  "frontend/Kitsune.App/src/widgets/bottom-tabs/ui/BottomTabBar.tsx": {
+    "mtime": 1797672639.7353463,
+    "seen": 1797673456.6043077,
+    "ast_hash": "47531c03931784013bebdbdc889135b6",
+    "semantic_hash": "47531c03931784013bebdbdc889135b6"
+  },
+  "frontend/Kitsune.App/tsconfig.json": {
+    "mtime": 1797672566.437343,
+    "seen": 1797673456.6043088,
+    "ast_hash": "c9f76c0297c17467105dca5fb33f86ce",
+    "semantic_hash": "c9f76c0297c17467105dca5fb33f86ce"
+  },
+  "frontend/Kitsune.Web.Admin/package.json": {
+    "mtime": 1797672396.2772841,
+    "seen": 1797673456.6043112,
+    "ast_hash": "8e8d45bc98178a72ab9f3f9e5d141517",
+    "semantic_hash": "8e8d45bc98178a72ab9f3f9e5d141517"
+  },
+  "frontend/Kitsune.Web.Admin/public/lottie/happy-fox.json": {
+    "mtime": 1787301431.4727888,
+    "seen": 1797673456.6043124,
+    "ast_hash": "0a2a9d2fdf719cb0d642cdb30afc6376",
+    "semantic_hash": "0a2a9d2fdf719cb0d642cdb30afc6376"
+  },
+  "frontend/Kitsune.Web.Admin/src/app/App.tsx": {
+    "mtime": 1797672542.0306811,
+    "seen": 1797673456.6043131,
+    "ast_hash": "57897b3ac6bb8e50e62decce4f313a2a",
+    "semantic_hash": "57897b3ac6bb8e50e62decce4f313a2a"
+  },
+  "frontend/Kitsune.Web.Admin/src/entities/admin/api/adminApi.ts": {
+    "mtime": 1797672541.5408764,
+    "seen": 1797673456.6043143,
+    "ast_hash": "17e5684d3af01e4af71e52c98e9da724",
+    "semantic_hash": "17e5684d3af01e4af71e52c98e9da724"
+  },
+  "frontend/Kitsune.Web.Admin/src/features/filter-bar/ui/AdminFilterBar.tsx": {
+    "mtime": 1797672541.6324806,
+    "seen": 1797673456.6043153,
+    "ast_hash": "696b0cacefe50d623f08cad61ff0843b",
+    "semantic_hash": "696b0cacefe50d623f08cad61ff0843b"
+  },
+  "frontend/Kitsune.Web.Admin/src/features/language-switcher/ui/AdminLanguageSwitcher.tsx": {
+    "mtime": 1797672541.5803754,
+    "seen": 1797673456.6043165,
+    "ast_hash": "d8ea0f912c7f8d9f1d77268ef2ce1133",
+    "semantic_hash": "d8ea0f912c7f8d9f1d77268ef2ce1133"
+  },
+  "frontend/Kitsune.Web.Admin/src/main.tsx": {
+    "mtime": 1797672542.0764444,
+    "seen": 1797673456.6043177,
+    "ast_hash": "3ada06f29937688c9b9d4058ee186030",
+    "semantic_hash": "3ada06f29937688c9b9d4058ee186030"
+  },
+  "frontend/Kitsune.Web.Admin/src/pages/content/ui/AdminContentPages.tsx": {
+    "mtime": 1797672541.971759,
+    "seen": 1797673456.6043186,
+    "ast_hash": "826c2dcbf58cb2d7e65d451361136981",
+    "semantic_hash": "826c2dcbf58cb2d7e65d451361136981"
+  },
+  "frontend/Kitsune.Web.Admin/src/pages/dashboard/ui/DashboardPage.tsx": {
+    "mtime": 1797672541.821568,
+    "seen": 1797673456.6043196,
+    "ast_hash": "c0731d9390975016b18d748f2989ff49",
+    "semantic_hash": "c0731d9390975016b18d748f2989ff49"
+  },
+  "frontend/Kitsune.Web.Admin/src/pages/dictionary/ui/AdminDictionaryPage.tsx": {
+    "mtime": 1797672541.921566,
+    "seen": 1797673456.6043205,
+    "ast_hash": "abd0ec63e8f2f0cab6e9d1e617127323",
+    "semantic_hash": "abd0ec63e8f2f0cab6e9d1e617127323"
+  },
+  "frontend/Kitsune.Web.Admin/src/pages/users/ui/UsersPage.tsx": {
+    "mtime": 1797672541.8675678,
+    "seen": 1797673456.6043217,
+    "ast_hash": "24b97d5354ef3fa2f8f67d95e1cfc305",
+    "semantic_hash": "24b97d5354ef3fa2f8f67d95e1cfc305"
+  },
+  "frontend/Kitsune.Web.Admin/src/shared/api/httpClient.ts": {
+    "mtime": 1797672471.5629234,
+    "seen": 1797673456.604323,
+    "ast_hash": "85938a7a698853d7db8127b3296af305",
+    "semantic_hash": "85938a7a698853d7db8127b3296af305"
+  },
+  "frontend/Kitsune.Web.Admin/src/shared/config/enums.ts": {
+    "mtime": 1797672471.493924,
+    "seen": 1797673456.6043239,
+    "ast_hash": "3f78a02b57c10b734091afcce39d32d0",
+    "semantic_hash": "3f78a02b57c10b734091afcce39d32d0"
+  },
+  "frontend/Kitsune.Web.Admin/src/shared/i18n/I18nContext.tsx": {
+    "mtime": 1797672471.7189355,
+    "seen": 1797673456.6043246,
+    "ast_hash": "f6b334c24b4fd7b7a8c8ec9591184db4",
+    "semantic_hash": "f6b334c24b4fd7b7a8c8ec9591184db4"
+  },
+  "frontend/Kitsune.Web.Admin/src/shared/i18n/messages.ts": {
+    "mtime": 1797672471.6516497,
+    "seen": 1797673456.6043255,
+    "ast_hash": "bbb671533c566f381f7286c7ce0cd05e",
+    "semantic_hash": "bbb671533c566f381f7286c7ce0cd05e"
+  },
+  "frontend/Kitsune.Web.Admin/src/shared/ui/EmptyState/EmptyState.tsx": {
+    "mtime": 1797672471.9567716,
+    "seen": 1797673456.6043267,
+    "ast_hash": "01fc124cc689746ecaad33e2674b9975",
+    "semantic_hash": "01fc124cc689746ecaad33e2674b9975"
+  },
+  "frontend/Kitsune.Web.Admin/src/shared/ui/LoadingFox/LoadingFox.tsx": {
+    "mtime": 1797672471.8855894,
+    "seen": 1797673456.6043277,
+    "ast_hash": "af7e5dd56e2530edf6fa38a95a45710e",
+    "semantic_hash": "af7e5dd56e2530edf6fa38a95a45710e"
+  },
+  "frontend/Kitsune.Web.Admin/src/shared/ui/icons/AdminIcons.tsx": {
+    "mtime": 1797672471.7881312,
+    "seen": 1797673456.6043286,
+    "ast_hash": "63b024362792eeba6114ef9dad34fb48",
+    "semantic_hash": "63b024362792eeba6114ef9dad34fb48"
+  },
+  "frontend/Kitsune.Web.Admin/src/vite-env.d.ts": {
+    "mtime": 1797672409.6817393,
+    "seen": 1797673456.6043296,
+    "ast_hash": "0352474ba2918efe13895edbc3780d94",
+    "semantic_hash": "0352474ba2918efe13895edbc3780d94"
+  },
+  "frontend/Kitsune.Web.Admin/src/widgets/admin-shell/ui/AdminShell.tsx": {
+    "mtime": 1797672541.7755656,
+    "seen": 1797673456.6043305,
+    "ast_hash": "d91186ef52c4253753f36f2b81f2d1a4",
+    "semantic_hash": "d91186ef52c4253753f36f2b81f2d1a4"
+  },
+  "frontend/Kitsune.Web.Admin/tsconfig.json": {
+    "mtime": 1797672396.479718,
+    "seen": 1797673456.6043315,
+    "ast_hash": "bd9b13fd7347fe8b3d236aeed6f0e4b7",
+    "semantic_hash": "bd9b13fd7347fe8b3d236aeed6f0e4b7"
+  },
+  "frontend/Kitsune.Web.Admin/vite.config.ts": {
+    "mtime": 1797672396.3994615,
+    "seen": 1797673456.6043327,
+    "ast_hash": "ba15a823440094cb45d8a7bc78bdff8d",
+    "semantic_hash": "ba15a823440094cb45d8a7bc78bdff8d"
+  },
+  "infrastructure/database/import-postgres.ps1": {
+    "mtime": 1797671980.6285782,
+    "seen": 1797673456.6043339,
+    "ast_hash": "631206debc93589f768308eda935e68b",
+    "semantic_hash": "631206debc93589f768308eda935e68b"
+  },
+  "infrastructure/database/kitsune-portable-schema.sql": {
+    "mtime": 1797671998.1482902,
+    "seen": 1797673456.6043346,
+    "ast_hash": "14d08af53d0b10cf52f1f450b0642487",
+    "semantic_hash": "14d08af53d0b10cf52f1f450b0642487"
+  },
+  "infrastructure/database/kitsune-post-data.sql": {
+    "mtime": 1797671998.1054745,
+    "seen": 1797673456.6043358,
+    "ast_hash": "c27cfcb131ab5b872967e9ba68ea3b0f",
+    "semantic_hash": "c27cfcb131ab5b872967e9ba68ea3b0f"
+  },
+  "infrastructure/database/kitsune-pre-data.sql": {
+    "mtime": 1797671998.0854297,
+    "seen": 1797673456.6043367,
+    "ast_hash": "02ae3aaa65d57959e1b7f85f18f42959",
+    "semantic_hash": "02ae3aaa65d57959e1b7f85f18f42959"
+  },
+  "infrastructure/database/supabase-schema-raw.sql": {
+    "mtime": 1797671763.918229,
+    "seen": 1797673456.6043377,
+    "ast_hash": "03fc82f835b54c1192b9790f67f0f990",
+    "semantic_hash": "03fc82f835b54c1192b9790f67f0f990"
+  },
+  "package.json": {
+    "mtime": 1797671625.2057655,
+    "seen": 1797673456.6043386,
+    "ast_hash": "652bd1a6a46a6aaed7534116bf3df21f",
+    "semantic_hash": "652bd1a6a46a6aaed7534116bf3df21f"
+  },
+  ".agents/CHANGELOG.md": {
+    "mtime": 1797671606.122439,
+    "seen": 1797673456.6043396,
+    "ast_hash": "c12d98f869e64e7a3ab2374f1198c0cc",
+    "semantic_hash": "c12d98f869e64e7a3ab2374f1198c0cc"
+  },
+  ".agents/rules/01-workflow-and-hygiene.md": {
+    "mtime": 1797671605.7451036,
+    "seen": 1797673456.6043408,
+    "ast_hash": "fa8b2c828f4778a04c428429c32c9a60",
+    "semantic_hash": "fa8b2c828f4778a04c428429c32c9a60"
+  },
+  ".agents/rules/02-ui-ux-and-theme.md": {
+    "mtime": 1797671605.763264,
+    "seen": 1797673456.6043415,
+    "ast_hash": "00c0ea11c182581f4daccd40cdddcbae",
+    "semantic_hash": "00c0ea11c182581f4daccd40cdddcbae"
+  },
+  ".agents/rules/03-code-quality-and-api.md": {
+    "mtime": 1797671605.7842145,
+    "seen": 1797673456.6043427,
+    "ast_hash": "afdefe83232e99f806f696ff45878198",
+    "semantic_hash": "afdefe83232e99f806f696ff45878198"
+  },
+  ".agents/rules/04-security-and-architecture.md": {
+    "mtime": 1797671605.8045127,
+    "seen": 1797673456.604344,
+    "ast_hash": "4d31c28229e891412e6aaa517ea1aaca",
+    "semantic_hash": "4d31c28229e891412e6aaa517ea1aaca"
+  },
+  "AGENTS.md": {
+    "mtime": 1797671605.7268777,
+    "seen": 1797673456.6043446,
+    "ast_hash": "1fc42ac63fef17f6b2be39f9f8c1b5bb",
+    "semantic_hash": "1fc42ac63fef17f6b2be39f9f8c1b5bb"
+  },
+  "README.md": {
+    "mtime": 1797671625.1487846,
+    "seen": 1797673456.6043458,
+    "ast_hash": "53ec4aa88b2e38b9c6882edfd6c9c58a",
+    "semantic_hash": "53ec4aa88b2e38b9c6882edfd6c9c58a"
+  },
+  "ai-service/README.md": {
+    "mtime": 1797671625.3658266,
+    "seen": 1797673456.6043465,
+    "ast_hash": "0251945cce0570fc24b207e7fe1857ac",
+    "semantic_hash": "0251945cce0570fc24b207e7fe1857ac"
+  },
+  "ai-service/requirements.txt": {
+    "mtime": 1797671625.291312,
+    "seen": 1797673456.604348,
+    "ast_hash": "b628644807f498612cb5823d084ad764",
+    "semantic_hash": "b628644807f498612cb5823d084ad764"
+  },
+  "docs/api/CONVENTIONS.md": {
+    "mtime": 1797671648.324023,
+    "seen": 1797673456.6043487,
+    "ast_hash": "8e98988bc12501c40e28e44cfe8fdc55",
+    "semantic_hash": "8e98988bc12501c40e28e44cfe8fdc55"
+  },
+  "docs/architecture/OVERVIEW.md": {
+    "mtime": 1797671648.2808733,
+    "seen": 1797673456.6043496,
+    "ast_hash": "e555009c040d4ae90f3dbf7ebc950359",
+    "semantic_hash": "e555009c040d4ae90f3dbf7ebc950359"
+  },
+  "docs/database/SCHEMA.md": {
+    "mtime": 1797671998.3626184,
+    "seen": 1797673456.6043508,
+    "ast_hash": "e0dea17d54cf8a3895857aec8ab222b8",
+    "semantic_hash": "e0dea17d54cf8a3895857aec8ab222b8"
+  },
+  "docs/design/THEME.md": {
+    "mtime": 1797671648.3019862,
+    "seen": 1797673456.6043518,
+    "ast_hash": "5056ada62b76c6fa63fc562d9f8e0875",
+    "semantic_hash": "5056ada62b76c6fa63fc562d9f8e0875"
+  },
+  "frontend/Kitsune.Web.Admin/index.html": {
+    "mtime": 1797672396.5612838,
+    "seen": 1797673456.6043525,
+    "ast_hash": "0b962b1184b17a6ff192c0fd1263aff7",
+    "semantic_hash": "0b962b1184b17a6ff192c0fd1263aff7"
+  },
+  "infrastructure/README.md": {
+    "mtime": 1797671648.2529724,
+    "seen": 1797673456.6043534,
+    "ast_hash": "fa77dcdd6ee8e137daff0f555db082c1",
+    "semantic_hash": "fa77dcdd6ee8e137daff0f555db082c1"
+  },
+  "infrastructure/docker/docker-compose.yml": {
+    "mtime": 1797671648.1873682,
+    "seen": 1797673456.6043546,
+    "ast_hash": "cec58d130f1ba64ff0fc8bd66c3d1798",
+    "semantic_hash": "cec58d130f1ba64ff0fc8bd66c3d1798"
+  },
+  "frontend/Kitsune.App/assets/LogoMark.png": {
+    "mtime": 1787305260.1697748,
+    "seen": 1797673456.6043553,
+    "ast_hash": "815917219eb92195e373bfcdc549fe19",
+    "semantic_hash": "815917219eb92195e373bfcdc549fe19"
+  },
+  "frontend/Kitsune.Web.Admin/public/Logo.png": {
+    "mtime": 1787305260.1637907,
+    "seen": 1797673456.6043563,
+    "ast_hash": "4f5586eaded2f85d761c8a255d8f5430",
+    "semantic_hash": "4f5586eaded2f85d761c8a255d8f5430"
+  },
+  "frontend/Kitsune.Web.Admin/public/LogoMark.png": {
+    "mtime": 1787305260.1697748,
+    "seen": 1797673456.6043575,
+    "ast_hash": "815917219eb92195e373bfcdc549fe19",
+    "semantic_hash": "815917219eb92195e373bfcdc549fe19"
+  }
+}

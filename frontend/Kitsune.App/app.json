@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Kitsune",
+    "slug": "kitsune-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/LogoMark.png",
+    "splash": {
+      "image": "./assets/LogoMark.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF8E8"
+    },
+    "android": {
+      "package": "com.kitsune.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/LogoMark.png",
+        "backgroundColor": "#FFF8E8"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.kitsune.app",
+      "supportsTablet": true
+    }
+  }
+}

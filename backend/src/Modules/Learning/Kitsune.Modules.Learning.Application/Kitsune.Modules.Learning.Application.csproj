@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\Kitsune.Shared.Application\Kitsune.Shared.Application.csproj" />
+    <ProjectReference Include="..\Kitsune.Modules.Learning.Domain\Kitsune.Modules.Learning.Domain.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: kitsune-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-Kitsune-local}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - kitsune_pgdata:/var/lib/postgresql/data
+      - ../database/kitsune-portable-schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-Kitsune-local}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  kitsune_pgdata:
