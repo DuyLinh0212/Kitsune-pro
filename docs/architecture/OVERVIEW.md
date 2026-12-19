@@ -3,13 +3,13 @@
 ## 1. High-Level Topology
 Kitsune follows a clean, scalable monorepo split into four execution planes:
 
-1. **Backend (`backend/`)** — ASP.NET Core 10 **Clean Architecture + Modular Monolith**:
-   - `Kitsune.Api`: Composition root, OpenAPI/Scalar metadata, global exception handling (`ProblemDetails`), CORS, database health & overview endpoints.
-   - `BuildingBlocks/`:
-     - `Kitsune.Shared.Domain`: Base entity primitives, `Result<T>`, `Error`, and shared strongly-typed `Enum` definitions (`JlptLevel`, `LanguageCode`, `UserRoleType`, `SrsRating`, `QuizModeType`).
-     - `Kitsune.Shared.Application`: Pagination (`PagedResult<T>`), query filter contracts, and `IDatabaseConnectionFactory`.
-     - `Kitsune.Shared.Infrastructure`: PostgreSQL / Neon Npgsql connection normalization (`DATABASE_URL` URI -> Npgsql connection string), `NpgsqlDataSource`, and health probes.
-   - `Modules/` (5 Bounded Contexts, each with `Domain`, `Application`, `Infrastructure`, `Presentation`):
+1. **Backend (`backend/Kitsune.sln`)** — ASP.NET Core 10 **Clean Architecture + Modular Monolith** with 5 side-by-side projects in one `.sln`:
+   - `Kitsune.Domain`: Base entity primitives, `Result<T>`, `Error`, shared `Enum` definitions, and `Modules/{Identity, Dictionary, Learning, Assessment, Community}` entities.
+   - `Kitsune.Application`: Pagination (`PagedRequest`, `PagedResult<T>`), database abstractions, and `Modules/{Identity, Dictionary, Learning, Assessment, Community}` use cases & repository contracts.
+   - `Kitsune.Infrastructure`: PostgreSQL / Neon Npgsql connection normalization (`-pooler` PgBouncer safe), health probes, and `Modules/{Identity, Dictionary, Learning, Assessment, Community}` repository implementations.
+   - `Kitsune.Api`: Composition root, OpenAPI/Scalar metadata, global exception handling (`ProblemDetails`), CORS, and `Endpoints/Modules/` Minimal API endpoints.
+   - `Kitsune.Tests`: xUnit test project included directly in `Kitsune.sln`.
+   - Bounded contexts inside `Modules/`:
      - **Identity**: `Users`, `Role`, `User_Role`, `OtpCodes`, `UserActivityLogs`
      - **Dictionary**: `Languages`, `VocabularyFolder`, `Vocabularies`, `VocabularyBookmarks`, `Radical`, `Kanji`, `KanjiStructures`, `KanjiComponents`, `KanjiBookmarks`, `GrammarPoints`, `GrammarExamples`
      - **Learning**: `Topics`, `Lessons`, `LessonItems`, `UserLessonProgress`, `SRSCards`, `SRSReviewLogs`, `SrsCardLessons`, `KnowledgeSkills`, `LearningEvidence`, `LearningKnowledgeStats`, `LearningStat`, `MinigameSessions`

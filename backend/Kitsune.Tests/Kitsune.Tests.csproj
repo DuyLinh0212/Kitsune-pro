@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Kitsune.Api\Kitsune.Api.csproj" />
+    <ProjectReference Include="..\Kitsune.Application\Kitsune.Application.csproj" />
+    <ProjectReference Include="..\Kitsune.Domain\Kitsune.Domain.csproj" />
+    <ProjectReference Include="..\Kitsune.Infrastructure\Kitsune.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

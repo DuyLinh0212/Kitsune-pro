@@ -7,11 +7,11 @@
     "build:web-user": "npm --prefix frontend/Kitsune.Web.User run build",
     "build:web-admin": "npm --prefix frontend/Kitsune.Web.Admin run build",
     "typecheck:mobile": "npm --prefix frontend/Kitsune.App run typecheck",
-    "build:backend": "dotnet build backend/Kitsune.slnx --configuration Release",
+    "build:backend": "dotnet build backend/Kitsune.sln --configuration Release",
     "build": "npm run build:web-user && npm run build:web-admin && npm run typecheck:mobile && npm run build:backend",
     "dev:web-user": "npm --prefix frontend/Kitsune.Web.User run dev",
     "dev:web-admin": "npm --prefix frontend/Kitsune.Web.Admin run dev",
-    "dev:backend": "dotnet run --project backend/src/Kitsune.Api/Kitsune.Api.csproj"
+    "dev:backend": "dotnet run --project backend/Kitsune.Api/Kitsune.Api.csproj"
   },
   "dependencies": {
     "@neon/config": "^1.18.1",

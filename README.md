@@ -23,7 +23,7 @@ Kitsune/
 1. Copy `.env.example` to `.env.local` and configure `DATABASE_URL` (local PostgreSQL `Kitsune-local` or Neon `Kitsune-staging` / `Kitsune-production`).
 2. Start backend API:
    ```powershell
-   dotnet run --project backend/src/Kitsune.Api/Kitsune.Api.csproj
+   dotnet run --project backend/Kitsune.Api/Kitsune.Api.csproj
    ```
 3. Build and run web apps:
    ```powershell
